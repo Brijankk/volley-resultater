@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-11-28T04:06:14+00:00",
+    "exported_at": "2026-11-29T03:12:09+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -74,6 +74,19 @@
     {
       "pool_id": "4123",
       "rank": 5,
+      "team_name": "SGF Vejle",
+      "games_played": 5,
+      "games_won": 3,
+      "games_lost": 2,
+      "sets_won": 9,
+      "sets_lost": 10,
+      "balls_won": 410,
+      "balls_lost": 422,
+      "points": 9
+    },
+    {
+      "pool_id": "4123",
+      "rank": 6,
       "team_name": "Odense Volleyball.2",
       "games_played": 5,
       "games_won": 2,
@@ -83,19 +96,6 @@
       "balls_won": 412,
       "balls_lost": 427,
       "points": 7
-    },
-    {
-      "pool_id": "4123",
-      "rank": 6,
-      "team_name": "SGF Vejle",
-      "games_played": 4,
-      "games_won": 2,
-      "games_lost": 2,
-      "sets_won": 6,
-      "sets_lost": 9,
-      "balls_won": 316,
-      "balls_lost": 341,
-      "points": 6
     },
     {
       "pool_id": "4123",
@@ -127,13 +127,13 @@
       "pool_id": "4123",
       "rank": 9,
       "team_name": "Volleyball Esbjerg",
-      "games_played": 4,
+      "games_played": 5,
       "games_won": 0,
-      "games_lost": 4,
-      "sets_won": 0,
-      "sets_lost": 12,
-      "balls_won": 227,
-      "balls_lost": 301,
+      "games_lost": 5,
+      "sets_won": 1,
+      "sets_lost": 15,
+      "balls_won": 308,
+      "balls_lost": 395,
       "points": 0
     }
   ],
@@ -759,19 +759,19 @@
       "court": "1",
       "address": "Skolebakken 171 6705 Esbjerg Ø Danmark",
       "referee1": "Jim Holm Hansen",
-      "referee2": "Vahid G. Mehdi",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
+      "referee2": null,
+      "result_home_sets": 3,
+      "result_away_sets": 1,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 18,
+      "away_balls1": 25,
+      "home_balls2": 25,
+      "away_balls2": 19,
+      "home_balls3": 25,
+      "away_balls3": 13,
+      "home_balls4": 26,
+      "away_balls4": 24,
       "home_balls5": null,
       "away_balls5": null,
       "result_note": "",
@@ -2364,16 +2364,16 @@
     },
     {
       "date": "2026-10-10T11:00:00",
-      "team": "Kolding VK.2",
-      "points": 0,
-      "cumulative_points": 0,
+      "team": "DSIO Odense",
+      "points": 3,
+      "cumulative_points": 6,
       "game_number": 2
     },
     {
       "date": "2026-10-10T11:00:00",
-      "team": "DSIO Odense",
-      "points": 3,
-      "cumulative_points": 6,
+      "team": "Kolding VK.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 2
     },
     {
@@ -2420,17 +2420,17 @@
     },
     {
       "date": "2026-10-25T14:00:00",
-      "team": "Aabenraa I&G",
-      "points": 1,
-      "cumulative_points": 1,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-25T14:00:00",
       "team": "Midtfyns VK",
       "points": 3,
       "cumulative_points": 9,
       "game_number": 3
+    },
+    {
+      "date": "2026-10-25T14:00:00",
+      "team": "Aabenraa I&G",
+      "points": 1,
+      "cumulative_points": 1,
+      "game_number": 2
     },
     {
       "date": "2026-10-25T14:30:00",
@@ -2490,23 +2490,16 @@
     },
     {
       "date": "2026-11-07T10:00:00",
-      "team": "Hornsyld IF",
-      "points": 3,
-      "cumulative_points": 10,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-07T10:00:00",
       "team": "Kolding VK.2",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 4
     },
     {
-      "date": "2026-11-07T14:30:00",
-      "team": "Odense Volleyball.2",
+      "date": "2026-11-07T10:00:00",
+      "team": "Hornsyld IF",
       "points": 3,
-      "cumulative_points": 7,
+      "cumulative_points": 10,
       "game_number": 4
     },
     {
@@ -2515,6 +2508,13 @@
       "points": 0,
       "cumulative_points": 0,
       "game_number": 3
+    },
+    {
+      "date": "2026-11-07T14:30:00",
+      "team": "Odense Volleyball.2",
+      "points": 3,
+      "cumulative_points": 7,
+      "game_number": 4
     },
     {
       "date": "2026-11-18T20:00:00",
@@ -2560,17 +2560,31 @@
     },
     {
       "date": "2026-11-22T14:00:00",
+      "team": "Volleyball Esbjerg",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 4
+    },
+    {
+      "date": "2026-11-22T14:00:00",
       "team": "Kolding VK.2",
       "points": 3,
       "cumulative_points": 3,
       "game_number": 5
     },
     {
-      "date": "2026-11-22T14:00:00",
+      "date": "2026-11-28T12:30:00",
+      "team": "SGF Vejle",
+      "points": 3,
+      "cumulative_points": 9,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-28T12:30:00",
       "team": "Volleyball Esbjerg",
       "points": 0,
       "cumulative_points": 0,
-      "game_number": 4
+      "game_number": 5
     }
   ],
   "result_matrix": {
@@ -2660,7 +2674,7 @@
       "Midtfyns VK": "",
       "Odense Volleyball.2": "",
       "SGF Vejle": "",
-      "Volleyball Esbjerg": ""
+      "Volleyball Esbjerg": "3-1"
     },
     "Volleyball Esbjerg": {
       "Aabenraa I&G": "",

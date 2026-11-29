@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-11-28T04:06:14+00:00",
+    "exported_at": "2026-11-29T03:12:09+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -23,14 +23,14 @@
       "pool_id": "4119",
       "rank": 1,
       "team_name": "Aalborg Volleyball",
-      "games_played": 5,
-      "games_won": 5,
+      "games_played": 6,
+      "games_won": 6,
       "games_lost": 0,
-      "sets_won": 15,
+      "sets_won": 18,
       "sets_lost": 4,
-      "balls_won": 462,
-      "balls_lost": 369,
-      "points": 15
+      "balls_won": 540,
+      "balls_lost": 441,
+      "points": 18
     },
     {
       "pool_id": "4119",
@@ -62,31 +62,44 @@
       "pool_id": "4119",
       "rank": 4,
       "team_name": "Randers VK",
-      "games_played": 4,
+      "games_played": 5,
       "games_won": 3,
-      "games_lost": 1,
+      "games_lost": 2,
       "sets_won": 11,
-      "sets_lost": 7,
-      "balls_won": 400,
-      "balls_lost": 388,
+      "sets_lost": 10,
+      "balls_won": 472,
+      "balls_lost": 466,
       "points": 10
     },
     {
       "pool_id": "4119",
       "rank": 5,
       "team_name": "Nordenskov UIF.2",
-      "games_played": 5,
+      "games_played": 6,
       "games_won": 3,
-      "games_lost": 2,
+      "games_lost": 3,
       "sets_won": 10,
-      "sets_lost": 8,
-      "balls_won": 405,
-      "balls_lost": 383,
+      "sets_lost": 11,
+      "balls_won": 458,
+      "balls_lost": 458,
       "points": 9
     },
     {
       "pool_id": "4119",
       "rank": 6,
+      "team_name": "Aarhus 1900",
+      "games_played": 4,
+      "games_won": 2,
+      "games_lost": 2,
+      "sets_won": 6,
+      "sets_lost": 7,
+      "balls_won": 299,
+      "balls_lost": 305,
+      "points": 6
+    },
+    {
+      "pool_id": "4119",
+      "rank": 7,
       "team_name": "ASV Aarhus.2",
       "games_played": 6,
       "games_won": 2,
@@ -96,19 +109,6 @@
       "balls_won": 477,
       "balls_lost": 501,
       "points": 6
-    },
-    {
-      "pool_id": "4119",
-      "rank": 7,
-      "team_name": "Aarhus 1900",
-      "games_played": 3,
-      "games_won": 1,
-      "games_lost": 2,
-      "sets_won": 3,
-      "sets_lost": 7,
-      "balls_won": 224,
-      "balls_lost": 252,
-      "points": 3
     },
     {
       "pool_id": "4119",
@@ -831,16 +831,16 @@
       "address": "Fyensgade 1 8900 Randers C Danmark",
       "referee1": "Morten Engborg Klein",
       "referee2": "Sander Madsen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 0,
+      "result_away_sets": 3,
+      "home_points": 0,
+      "away_points": 3,
+      "home_balls1": 23,
+      "away_balls1": 25,
+      "home_balls2": 25,
+      "away_balls2": 27,
+      "home_balls3": 24,
+      "away_balls3": 26,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -860,16 +860,16 @@
       "address": "Vrenderupvej 40 C Vrenderup 6818 Årre Danmark",
       "referee1": "Bruno Schmidt Bennedsen",
       "referee2": "Per Vind Petersen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 0,
+      "result_away_sets": 3,
+      "home_points": 0,
+      "away_points": 3,
+      "home_balls1": 14,
+      "away_balls1": 25,
+      "home_balls2": 16,
+      "away_balls2": 25,
+      "home_balls3": 23,
+      "away_balls3": 25,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -2850,16 +2850,16 @@
     },
     {
       "date": "2026-10-04T12:00:00",
-      "team": "VK Raptus",
-      "points": 3,
-      "cumulative_points": 3,
+      "team": "ASV Aarhus.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 1
     },
     {
       "date": "2026-10-04T12:00:00",
-      "team": "ASV Aarhus.2",
-      "points": 0,
-      "cumulative_points": 0,
+      "team": "VK Raptus",
+      "points": 3,
+      "cumulative_points": 3,
       "game_number": 1
     },
     {
@@ -2934,17 +2934,17 @@
     },
     {
       "date": "2026-10-25T16:00:00",
-      "team": "Aalborg Volleyball",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-25T16:00:00",
       "team": "Kolding VK",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 3
+    },
+    {
+      "date": "2026-10-25T16:00:00",
+      "team": "Aalborg Volleyball",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 2
     },
     {
       "date": "2026-10-28T20:30:00",
@@ -3032,17 +3032,17 @@
     },
     {
       "date": "2026-11-07T14:00:00",
-      "team": "Nordenskov UIF.2",
-      "points": 3,
-      "cumulative_points": 9,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-07T14:00:00",
       "team": "Randers VK",
       "points": 1,
       "cumulative_points": 7,
       "game_number": 3
+    },
+    {
+      "date": "2026-11-07T14:00:00",
+      "team": "Nordenskov UIF.2",
+      "points": 3,
+      "cumulative_points": 9,
+      "game_number": 4
     },
     {
       "date": "2026-11-07T18:30:00",
@@ -3060,17 +3060,17 @@
     },
     {
       "date": "2026-11-08T10:00:00",
-      "team": "ASV Aarhus.2",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 5
-    },
-    {
-      "date": "2026-11-08T10:00:00",
       "team": "DHV Odense",
       "points": 3,
       "cumulative_points": 7,
       "game_number": 3
+    },
+    {
+      "date": "2026-11-08T10:00:00",
+      "team": "ASV Aarhus.2",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 5
     },
     {
       "date": "2026-11-14T11:00:00",
@@ -3088,31 +3088,17 @@
     },
     {
       "date": "2026-11-21T17:00:00",
-      "team": "Ikast KFUM.2",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-21T17:00:00",
       "team": "DHV Odense",
       "points": 3,
       "cumulative_points": 10,
       "game_number": 4
     },
     {
-      "date": "2026-11-22T12:00:00",
-      "team": "Randers VK",
-      "points": 3,
-      "cumulative_points": 10,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-22T12:00:00",
-      "team": "Kolding VK",
+      "date": "2026-11-21T17:00:00",
+      "team": "Ikast KFUM.2",
       "points": 0,
-      "cumulative_points": 3,
-      "game_number": 5
+      "cumulative_points": 0,
+      "game_number": 4
     },
     {
       "date": "2026-11-22T12:00:00",
@@ -3129,11 +3115,18 @@
       "game_number": 5
     },
     {
-      "date": "2026-11-22T17:00:00",
-      "team": "Nordenskov UIF.2",
+      "date": "2026-11-22T12:00:00",
+      "team": "Kolding VK",
       "points": 0,
-      "cumulative_points": 9,
+      "cumulative_points": 3,
       "game_number": 5
+    },
+    {
+      "date": "2026-11-22T12:00:00",
+      "team": "Randers VK",
+      "points": 3,
+      "cumulative_points": 10,
+      "game_number": 4
     },
     {
       "date": "2026-11-22T17:00:00",
@@ -3141,6 +3134,41 @@
       "points": 3,
       "cumulative_points": 15,
       "game_number": 5
+    },
+    {
+      "date": "2026-11-22T17:00:00",
+      "team": "Nordenskov UIF.2",
+      "points": 0,
+      "cumulative_points": 9,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-28T13:00:00",
+      "team": "Aalborg Volleyball",
+      "points": 3,
+      "cumulative_points": 18,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-28T13:00:00",
+      "team": "Randers VK",
+      "points": 0,
+      "cumulative_points": 10,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-28T16:00:00",
+      "team": "Nordenskov UIF.2",
+      "points": 0,
+      "cumulative_points": 9,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-28T16:00:00",
+      "team": "Aarhus 1900",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 4
     }
   ],
   "result_matrix": {
@@ -3231,7 +3259,7 @@
     "Nordenskov UIF.2": {
       "ASV Aarhus.2": "3-0",
       "Aalborg Volleyball": "1-3",
-      "Aarhus 1900": "",
+      "Aarhus 1900": "0-3",
       "Bedsted KFUM": "",
       "DHV Odense": "",
       "Ikast KFUM.2": "",
@@ -3242,7 +3270,7 @@
     },
     "Randers VK": {
       "ASV Aarhus.2": "3-1",
-      "Aalborg Volleyball": "",
+      "Aalborg Volleyball": "0-3",
       "Aarhus 1900": "",
       "Bedsted KFUM": "3-1",
       "DHV Odense": "",
