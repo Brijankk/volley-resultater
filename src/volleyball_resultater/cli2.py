@@ -59,33 +59,7 @@ def main(argv: list[str] | None = None) -> int:
         with open(pool_path, encoding="utf-8") as file:
             pool_data = json.load(file)
         json_matches.extend(pool_data.get("matches", []))
-
-    match_rename = {
-        "kamp_id": "match_id",
-        "starts_at": "match_time",
-        "result_home_sets": "home_sets",
-        "result_away_sets": "away_sets",
-        "result_note": "note",
-    }
-    matches_from_json = pd.DataFrame(json_matches).rename(columns=match_rename)
-    match_columns = [
-        "pool_id", "match_id", "match_number", "match_time", "home_team", "away_team",
-        "venue", "court", "address", "referee1", "referee2", "home_sets", "away_sets",
-        "home_points", "away_points", "home_balls1", "away_balls1", "home_balls2",
-        "away_balls2", "home_balls3", "away_balls3", "home_balls4", "away_balls4",
-        "home_balls5", "away_balls5", "note",
-    ]
-    for column in match_columns:
-        if column not in matches_from_json:
-            matches_from_json[column] = pd.NA
-    matches_from_json = matches_from_json[match_columns]
-    matches_from_json["pool_id"] = matches_from_json["pool_id"].astype(int)
-    matches_from_json["match_id"] = matches_from_json["match_id"].astype(int)
-    matches_from_json["match_time"] = pd.to_datetime(matches_from_json["match_time"])
-    numeric_columns = [column for column in match_columns if column.endswith(("_sets", "_points", "_balls1", "_balls2", "_balls3", "_balls4", "_balls5"))]
-    matches_from_json[numeric_columns] = matches_from_json[numeric_columns].astype("Int64")
-    matches_from_json["note"] = matches_from_json["note"].replace('', pd.NA)
-    matches_from_json.sort_values(by='match_id', ignore_index=True, inplace=True)
+    matches_from_json = format_json_matches(pd.DataFrame(json_matches))
 
     now = pd.Timestamp.now(tz='CET').tz_localize(None)
     recent_matches = matches_from_json.loc[
@@ -93,53 +67,20 @@ def main(argv: list[str] | None = None) -> int:
         matches_from_json['match_time'].le(now)
     ]
     if recent_matches.empty:
-        print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: Nor recent matches found. Exiting")
+        print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: No recent matches found. Exiting")
         return 0
 
+    # Get recent matched and check for updates
+    print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: Getting schedules and match details")
+    schedule_list = []
+    for pool_id in recent_matches["pool_id"].drop_duplicates():
+        schedule_list.append(scraper.scrape_pool_schedule(pool_id))
+    schedules = pd.concat(schedule_list).reset_index(drop=True)
 
-    district_options = scraper.get_filter_options(LeagueFilters.District)
-    if set(args.district).difference(district_options["text"]):
-        print("One or more districts not found.")
-        return 2
-
-    print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: Getting leagues")
-    league_list = [
-        scraper.get_league_ids(district, gender, current_season, "Senior")
-        for district, gender in product(args.district, GENDERS)
-    ]
-    leagues = pd.concat(league_list).reset_index(drop=True)
-    leagues_filtered = frame_filter(leagues, config["league_filter"])
-
-    print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: Getting pools")
-    pool_list = [scraper.get_pool_ids(league_id) for league_id in leagues_filtered["league_id"]]
-    pools = pd.concat(pool_list).reset_index(drop=True)
-
-    print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: Getting rankings and schedules")
-    rankings = pd.concat(
-        [scraper.scrape_pool_ranking(pool_id) for pool_id in pools["pool_id"]],
-        ignore_index=True,
-    )
-    schedules = pd.concat(
-        [scraper.scrape_pool_schedule(pool_id) for pool_id in recent_matches["pool_id"].drop_duplicates()],
-        ignore_index=True,
-    )
-
-    # now = pd.Timestamp.now(tz="Europe/Copenhagen").tz_localize(None)
-    # cutoff = now - pd.Timedelta(days=1)
-    # recent_schedules = schedules.loc[
-    #     schedules["match_time"].notna()
-    #     & schedules["match_time"].ge(cutoff)
-    #     & schedules["match_time"].le(now)
-    # ]
-    # print(
-    #     f"{len(schedules)} matches found; fetching details for "
-    #     f"{len(recent_schedules)} matches from the last two days."
-    # )
-    detail_frames = [
-        scraper.scrape_match_details(match_id)
-        for match_id in recent_matches["match_id"]
-    ]
-    match_details = pd.concat(detail_frames, ignore_index=True) if detail_frames else pd.DataFrame()
+    match_details_list = []
+    for match_id in recent_matches["match_id"]:
+        match_details_list.append(scraper.scrape_match_details(match_id))
+    match_details = pd.concat(match_details_list).reset_index(drop=True)
 
     matches = schedules.merge(match_details, on='match_id', how='inner')
     matches.loc[matches['venue'].notna(), 'address'] = matches.loc[matches['venue'].notna()].apply(
@@ -147,7 +88,7 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     matches_updated = pd.concat(
-        [
+        objs=[
             matches_from_json,
             matches,
         ]
@@ -157,11 +98,29 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: No updates found. Exiting")
         return 0
 
-    # cols = ['match_id', 'match_time', 'home_team', 'away_team', 'home_sets', 'away_sets']
-    # cols = matches_from_json.columns
-    # df1 = matches_from_json.loc[matches_from_json['match_id'].isin(matches['match_id'])][cols].reset_index(drop=True)
-    # df2 = matches.sort_values('match_id')[cols].reset_index(drop=True)
-    # df1.equals(df2)
+    # Only fetch new rankings and league/pool data when we now there might be changes
+    district_options = scraper.get_filter_options(LeagueFilters.District)
+    if set(args.district).difference(district_options["text"]):
+        print("One or more districts not found.")
+        return 2
+
+    league_list = []
+    for district, gender in product(args.district, GENDERS):
+        league = scraper.get_league_ids(district, gender, current_season, "Senior")
+        league_list.append(league)
+    leagues = pd.concat(league_list).reset_index(drop=True)
+    leagues_filtered = frame_filter(leagues, config['league_filter'])
+
+    print(f"{pd.Timestamp.now(): %Y-%m-%d %H:%M:%S}: Getting pools")
+    pool_list = []
+    for league_id in leagues_filtered['league_id']:
+        pool_list.append(scraper.get_pool_ids(league_id))
+    pools = pd.concat(pool_list).reset_index(drop=True)
+
+    rank_list = []
+    for pool_id in pools['pool_id']:
+        rank_list.append(scraper.scrape_pool_ranking(pool_id))
+    rankings = pd.concat(rank_list).reset_index(drop=True)
 
     with TemporaryDirectory(prefix="volleyball-live-") as temporary_directory:
         repo = Repository(Path(temporary_directory) / "volleyball.sqlite")
@@ -179,6 +138,37 @@ def main(argv: list[str] | None = None) -> int:
 
     return 0
 
+def format_json_matches(matches: pd.DataFrame) -> pd.DataFrame:
+    df = matches.copy()
+    match_rename = {
+        "kamp_id": "match_id",
+        "starts_at": "match_time",
+        "result_home_sets": "home_sets",
+        "result_away_sets": "away_sets",
+        "result_note": "note",
+    }
+    match_columns = [
+        "pool_id", "match_id", "match_number", "match_time", "home_team", "away_team",
+        "venue", "court", "address", "referee1", "referee2", "home_sets", "away_sets",
+        "home_points", "away_points", "home_balls1", "away_balls1", "home_balls2",
+        "away_balls2", "home_balls3", "away_balls3", "home_balls4", "away_balls4",
+        "home_balls5", "away_balls5", "note",
+    ]
+
+    df.rename(columns=match_rename, inplace=True)
+    for column in match_columns:
+        if column not in df:
+            df[column] = pd.NA
+    df = df[match_columns]
+    df["pool_id"] = df["pool_id"].astype(int)
+    df["match_id"] = df["match_id"].astype(int)
+    df["match_time"] = pd.to_datetime(df["match_time"])
+    numeric_columns = [column for column in match_columns if column.endswith(("_sets", "_points", "_balls1", "_balls2", "_balls3", "_balls4", "_balls5"))]
+    df[numeric_columns] = df[numeric_columns].astype("Int64")
+    df["note"] = df["note"].replace('', pd.NA)
+    df.sort_values(by='match_id', ignore_index=True, inplace=True)
+
+    return df
 
 if __name__ == "__main__":
     raise SystemExit(main())
