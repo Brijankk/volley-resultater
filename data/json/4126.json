@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-11-29T11:01:00+00:00",
+    "exported_at": "2026-11-30T03:42:16+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -35,6 +35,19 @@
     {
       "pool_id": "4126",
       "rank": 2,
+      "team_name": "Aarhus 1900",
+      "games_played": 6,
+      "games_won": 5,
+      "games_lost": 1,
+      "sets_won": 16,
+      "sets_lost": 7,
+      "balls_won": 543,
+      "balls_lost": 451,
+      "points": 15
+    },
+    {
+      "pool_id": "4126",
+      "rank": 3,
       "team_name": "Kolding VK",
       "games_played": 6,
       "games_won": 5,
@@ -47,28 +60,15 @@
     },
     {
       "pool_id": "4126",
-      "rank": 3,
-      "team_name": "Aarhus 1900",
-      "games_played": 5,
-      "games_won": 4,
-      "games_lost": 1,
-      "sets_won": 13,
-      "sets_lost": 7,
-      "balls_won": 468,
-      "balls_lost": 397,
-      "points": 12
-    },
-    {
-      "pool_id": "4126",
       "rank": 4,
       "team_name": "Sønderborg VK",
-      "games_played": 5,
+      "games_played": 6,
       "games_won": 3,
-      "games_lost": 2,
+      "games_lost": 3,
       "sets_won": 12,
-      "sets_lost": 6,
-      "balls_won": 415,
-      "balls_lost": 368,
+      "sets_lost": 9,
+      "balls_won": 469,
+      "balls_lost": 443,
       "points": 10
     },
     {
@@ -847,16 +847,16 @@
       "address": "Grundtvigs Allè 86 6400 Sønderborg Danmark",
       "referee1": "Morten Andersen",
       "referee2": "Per Sørensen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 0,
+      "result_away_sets": 3,
+      "home_points": 0,
+      "away_points": 3,
+      "home_balls1": 14,
+      "away_balls1": 25,
+      "home_balls2": 23,
+      "away_balls2": 25,
+      "home_balls3": 17,
+      "away_balls3": 25,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -905,35 +905,6 @@
       "address": "Funder Skolevej 5 8600 Silkeborg Danmark",
       "referee1": "Carsten B. Nielsen",
       "referee2": "Vakant dommer",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
-      "home_balls5": null,
-      "away_balls5": null,
-      "result_note": "",
-      "starts_at_time_known": true
-    },
-    {
-      "pool_id": "4126",
-      "kamp_id": 75992,
-      "match_number": 148754,
-      "starts_at": "2026-12-05T16:00:00",
-      "home_team": "Nordenskov UIF",
-      "away_team": "Hornsyld IF",
-      "venue": "Helle Hallen - Granly Volley Arena",
-      "court": "1",
-      "address": "Vrenderupvej 40 C Vrenderup 6818 Årre Danmark",
-      "referee1": null,
-      "referee2": null,
       "result_home_sets": null,
       "result_away_sets": null,
       "home_points": null,
@@ -2226,6 +2197,35 @@
       "away_balls5": null,
       "result_note": "",
       "starts_at_time_known": true
+    },
+    {
+      "pool_id": "4126",
+      "kamp_id": 75992,
+      "match_number": 148754,
+      "starts_at": null,
+      "home_team": "Nordenskov UIF",
+      "away_team": "Hornsyld IF",
+      "venue": "Helle Hallen - Granly Volley Arena",
+      "court": "1",
+      "address": "Vrenderupvej 40 C Vrenderup 6818 Årre Danmark",
+      "referee1": null,
+      "referee2": null,
+      "result_home_sets": null,
+      "result_away_sets": null,
+      "home_points": null,
+      "away_points": null,
+      "home_balls1": null,
+      "away_balls1": null,
+      "home_balls2": null,
+      "away_balls2": null,
+      "home_balls3": null,
+      "away_balls3": null,
+      "home_balls4": null,
+      "away_balls4": null,
+      "home_balls5": null,
+      "away_balls5": null,
+      "result_note": "KU",
+      "starts_at_time_known": false
     }
   ],
   "cumulative_points": [
@@ -2308,13 +2308,6 @@
     },
     {
       "date": "2026-10-03T12:00:00",
-      "team": "Volleyball Esbjerg.2",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 1
-    },
-    {
-      "date": "2026-10-03T12:00:00",
       "team": "Kolding VK",
       "points": 3,
       "cumulative_points": 3,
@@ -2335,6 +2328,13 @@
       "game_number": 1
     },
     {
+      "date": "2026-10-03T12:00:00",
+      "team": "Volleyball Esbjerg.2",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 1
+    },
+    {
       "date": "2026-10-04T10:30:00",
       "team": "Odense Volleyball 3",
       "points": 3,
@@ -2350,23 +2350,16 @@
     },
     {
       "date": "2026-10-06T19:00:00",
-      "team": "Hornsyld IF",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-06T19:00:00",
       "team": "Sønderborg VK",
       "points": 3,
       "cumulative_points": 6,
       "game_number": 2
     },
     {
-      "date": "2026-10-10T15:30:00",
-      "team": "Kolding VK",
-      "points": 3,
-      "cumulative_points": 6,
+      "date": "2026-10-06T19:00:00",
+      "team": "Hornsyld IF",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 2
     },
     {
@@ -2374,6 +2367,13 @@
       "team": "Nordenskov UIF",
       "points": 0,
       "cumulative_points": 0,
+      "game_number": 2
+    },
+    {
+      "date": "2026-10-10T15:30:00",
+      "team": "Kolding VK",
+      "points": 3,
+      "cumulative_points": 6,
       "game_number": 2
     },
     {
@@ -2420,24 +2420,17 @@
     },
     {
       "date": "2026-10-25T14:00:00",
-      "team": "Kolding VK",
-      "points": 3,
-      "cumulative_points": 9,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-25T14:00:00",
       "team": "Aarhus 1900",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 1
     },
     {
-      "date": "2026-10-31T10:00:00",
-      "team": "Aarhus 1900",
+      "date": "2026-10-25T14:00:00",
+      "team": "Kolding VK",
       "points": 3,
-      "cumulative_points": 3,
-      "game_number": 2
+      "cumulative_points": 9,
+      "game_number": 3
     },
     {
       "date": "2026-10-31T10:00:00",
@@ -2445,6 +2438,13 @@
       "points": 0,
       "cumulative_points": 3,
       "game_number": 4
+    },
+    {
+      "date": "2026-10-31T10:00:00",
+      "team": "Aarhus 1900",
+      "points": 3,
+      "cumulative_points": 3,
+      "game_number": 2
     },
     {
       "date": "2026-10-31T12:00:00",
@@ -2490,30 +2490,30 @@
     },
     {
       "date": "2026-11-07T10:30:00",
-      "team": "Odense Volleyball 3",
-      "points": 3,
-      "cumulative_points": 12,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-07T10:30:00",
       "team": "Volleyball Esbjerg.2",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 4
     },
     {
-      "date": "2026-11-07T12:00:00",
-      "team": "Hornsyld IF",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 5
+      "date": "2026-11-07T10:30:00",
+      "team": "Odense Volleyball 3",
+      "points": 3,
+      "cumulative_points": 12,
+      "game_number": 4
     },
     {
       "date": "2026-11-07T12:00:00",
       "team": "Kolding VK",
       "points": 3,
       "cumulative_points": 12,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-07T12:00:00",
+      "team": "Hornsyld IF",
+      "points": 0,
+      "cumulative_points": 3,
       "game_number": 5
     },
     {
@@ -2546,17 +2546,17 @@
     },
     {
       "date": "2026-11-14T13:00:00",
-      "team": "Volleyball Esbjerg.2",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 5
-    },
-    {
-      "date": "2026-11-14T13:00:00",
       "team": "Aarhus 1900",
       "points": 3,
       "cumulative_points": 9,
       "game_number": 4
+    },
+    {
+      "date": "2026-11-14T13:00:00",
+      "team": "Volleyball Esbjerg.2",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 5
     },
     {
       "date": "2026-11-21T13:00:00",
@@ -2574,17 +2574,17 @@
     },
     {
       "date": "2026-11-21T13:00:00",
-      "team": "DHV Odense.3",
-      "points": 0,
-      "cumulative_points": 1,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-21T13:00:00",
       "team": "Odense Volleyball 3",
       "points": 3,
       "cumulative_points": 15,
       "game_number": 5
+    },
+    {
+      "date": "2026-11-21T13:00:00",
+      "team": "DHV Odense.3",
+      "points": 0,
+      "cumulative_points": 1,
+      "game_number": 4
     },
     {
       "date": "2026-11-22T10:00:00",
@@ -2602,17 +2602,31 @@
     },
     {
       "date": "2026-11-22T15:00:00",
+      "team": "Aarhus 1900",
+      "points": 3,
+      "cumulative_points": 12,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-22T15:00:00",
       "team": "Nordenskov UIF",
       "points": 1,
       "cumulative_points": 7,
       "game_number": 5
     },
     {
-      "date": "2026-11-22T15:00:00",
+      "date": "2026-11-29T13:00:00",
+      "team": "Sønderborg VK",
+      "points": 0,
+      "cumulative_points": 10,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-29T13:00:00",
       "team": "Aarhus 1900",
       "points": 3,
-      "cumulative_points": 12,
-      "game_number": 5
+      "cumulative_points": 15,
+      "game_number": 6
     }
   ],
   "result_matrix": {
@@ -2694,7 +2708,7 @@
       "Volleyball Esbjerg.2": ""
     },
     "Sønderborg VK": {
-      "Aarhus 1900": "",
+      "Aarhus 1900": "0-3",
       "DHV Odense.3": "3-0",
       "Funder GF": "",
       "Hornsyld IF": "3-0",

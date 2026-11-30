@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-11-29T11:01:00+00:00",
+    "exported_at": "2026-11-30T03:42:16+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -49,14 +49,14 @@
       "pool_id": "4119",
       "rank": 3,
       "team_name": "DHV Odense",
-      "games_played": 4,
-      "games_won": 3,
+      "games_played": 5,
+      "games_won": 4,
       "games_lost": 1,
-      "sets_won": 11,
+      "sets_won": 14,
       "sets_lost": 5,
-      "balls_won": 362,
-      "balls_lost": 334,
-      "points": 10
+      "balls_won": 444,
+      "balls_lost": 403,
+      "points": 13
     },
     {
       "pool_id": "4119",
@@ -87,19 +87,6 @@
     {
       "pool_id": "4119",
       "rank": 6,
-      "team_name": "Aarhus 1900",
-      "games_played": 4,
-      "games_won": 2,
-      "games_lost": 2,
-      "sets_won": 6,
-      "sets_lost": 7,
-      "balls_won": 299,
-      "balls_lost": 305,
-      "points": 6
-    },
-    {
-      "pool_id": "4119",
-      "rank": 7,
       "team_name": "ASV Aarhus.2",
       "games_played": 6,
       "games_won": 2,
@@ -108,6 +95,19 @@
       "sets_lost": 12,
       "balls_won": 477,
       "balls_lost": 501,
+      "points": 6
+    },
+    {
+      "pool_id": "4119",
+      "rank": 7,
+      "team_name": "Aarhus 1900",
+      "games_played": 5,
+      "games_won": 2,
+      "games_lost": 3,
+      "sets_won": 6,
+      "sets_lost": 10,
+      "balls_won": 368,
+      "balls_lost": 387,
       "points": 6
     },
     {
@@ -354,35 +354,6 @@
       "away_balls5": null,
       "result_note": "",
       "starts_at_time_known": true
-    },
-    {
-      "pool_id": "4119",
-      "kamp_id": 75432,
-      "match_number": 148194,
-      "starts_at": "2026-10-25T00:00:00",
-      "home_team": "Aarhus 1900",
-      "away_team": "Ikast KFUM.2",
-      "venue": "Frederiksbjerghallerne",
-      "court": "1",
-      "address": "F. Vestergaards Gade 3 8000 Århus C Danmark",
-      "referee1": null,
-      "referee2": null,
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
-      "home_balls5": null,
-      "away_balls5": null,
-      "result_note": "KU",
-      "starts_at_time_known": false
     },
     {
       "pool_id": "4119",
@@ -889,16 +860,16 @@
       "address": "Mejerivej 1 5260 Odense S Danmark",
       "referee1": "Bruno Schmidt Bennedsen",
       "referee2": "Birger Jensen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 3,
+      "result_away_sets": 0,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 25,
+      "away_balls1": 16,
+      "home_balls2": 27,
+      "away_balls2": 25,
+      "home_balls3": 30,
+      "away_balls3": 28,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -1116,9 +1087,9 @@
       "starts_at": "2026-12-13T12:00:00",
       "home_team": "Aalborg Volleyball",
       "away_team": "DHV Odense",
-      "venue": "Aalborg Stadionhal 2",
+      "venue": "Aalborg Katedralskole",
       "court": "1",
-      "address": "Annebergvej 48 9000 Aalborg Danmark",
+      "address": "Skt. Jørgensgade 5 9000 Aalborg Danmark",
       "referee1": "Ruslan Khodak",
       "referee2": "Gunner Bendtsen",
       "result_home_sets": null,
@@ -1832,6 +1803,35 @@
       "home_balls5": null,
       "away_balls5": null,
       "result_note": "",
+      "starts_at_time_known": true
+    },
+    {
+      "pool_id": "4119",
+      "kamp_id": 75432,
+      "match_number": 148194,
+      "starts_at": "2027-02-14T12:00:00",
+      "home_team": "Aarhus 1900",
+      "away_team": "Ikast KFUM.2",
+      "venue": "Frederiksbjerghallerne",
+      "court": "1",
+      "address": "F. Vestergaards Gade 3 8000 Århus C Danmark",
+      "referee1": null,
+      "referee2": null,
+      "result_home_sets": null,
+      "result_away_sets": null,
+      "home_points": null,
+      "away_points": null,
+      "home_balls1": null,
+      "away_balls1": null,
+      "home_balls2": null,
+      "away_balls2": null,
+      "home_balls3": null,
+      "away_balls3": null,
+      "home_balls4": null,
+      "away_balls4": null,
+      "home_balls5": null,
+      "away_balls5": null,
+      "result_note": "KU",
       "starts_at_time_known": true
     },
     {
@@ -2808,14 +2808,14 @@
     },
     {
       "date": null,
-      "team": "Aarhus 1900",
+      "team": "Ikast KFUM.2",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 0
     },
     {
       "date": null,
-      "team": "Ikast KFUM.2",
+      "team": "Aarhus 1900",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 0
@@ -3088,16 +3088,16 @@
     },
     {
       "date": "2026-11-21T17:00:00",
-      "team": "DHV Odense",
-      "points": 3,
-      "cumulative_points": 10,
+      "team": "Ikast KFUM.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 4
     },
     {
       "date": "2026-11-21T17:00:00",
-      "team": "Ikast KFUM.2",
-      "points": 0,
-      "cumulative_points": 0,
+      "team": "DHV Odense",
+      "points": 3,
+      "cumulative_points": 10,
       "game_number": 4
     },
     {
@@ -3109,10 +3109,10 @@
     },
     {
       "date": "2026-11-22T12:00:00",
-      "team": "VK Raptus",
+      "team": "Randers VK",
       "points": 3,
-      "cumulative_points": 13,
-      "game_number": 5
+      "cumulative_points": 10,
+      "game_number": 4
     },
     {
       "date": "2026-11-22T12:00:00",
@@ -3123,10 +3123,10 @@
     },
     {
       "date": "2026-11-22T12:00:00",
-      "team": "Randers VK",
+      "team": "VK Raptus",
       "points": 3,
-      "cumulative_points": 10,
-      "game_number": 4
+      "cumulative_points": 13,
+      "game_number": 5
     },
     {
       "date": "2026-11-22T17:00:00",
@@ -3158,17 +3158,31 @@
     },
     {
       "date": "2026-11-28T16:00:00",
+      "team": "Aarhus 1900",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 4
+    },
+    {
+      "date": "2026-11-28T16:00:00",
       "team": "Nordenskov UIF.2",
       "points": 0,
       "cumulative_points": 9,
       "game_number": 6
     },
     {
-      "date": "2026-11-28T16:00:00",
-      "team": "Aarhus 1900",
+      "date": "2026-11-29T18:00:00",
+      "team": "DHV Odense",
       "points": 3,
+      "cumulative_points": 13,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-29T18:00:00",
+      "team": "Aarhus 1900",
+      "points": 0,
       "cumulative_points": 6,
-      "game_number": 4
+      "game_number": 5
     }
   ],
   "result_matrix": {
@@ -3223,7 +3237,7 @@
     "DHV Odense": {
       "ASV Aarhus.2": "",
       "Aalborg Volleyball": "",
-      "Aarhus 1900": "",
+      "Aarhus 1900": "3-0",
       "Bedsted KFUM": "",
       "DHV Odense": "",
       "Ikast KFUM.2": "3-1",
