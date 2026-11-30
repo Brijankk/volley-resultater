@@ -169,7 +169,7 @@ def main(argv: list[str] | None = None) -> int:
             repo.upsert_leagues(leagues_filtered)
             repo.upsert_pools(pools)
             repo.upsert_rankings(rankings)
-            repo.upsert_matches(matches_from_json)
+            repo.upsert_matches(matches_updated)
             repo.commit()
         finally:
             repo.close()
