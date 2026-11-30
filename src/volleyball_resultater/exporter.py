@@ -158,7 +158,7 @@ def frontend_pool_grouping(pools: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFr
 
     liga_idx = df['league_name'].str.contains('volleyligaen', case=False)
     pokal_idx = df['league_name'].str.contains('pokal|lp', case=False)
-    bracket_idx = df['league_name'].str.contains('finale|bronze|/|runde', case=False)
+    bracket_idx = df['league_name'].str.contains('finale|bronze|semi|/|runde', case=False)
 
     df['format'] = bracket_idx.map({True: 'Bracket', False: 'Robin'})
     df.loc[liga_idx, 'frontend_league_name'] = 'Volleyligaen'
