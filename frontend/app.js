@@ -131,7 +131,6 @@ async function init() {
     bindEvents();
     await loadSelectedPool();
     els.status.textContent = "Ready";
-    prefetchAllPoolData();
   } catch (error) {
     els.status.textContent = "Kunne ikke indlæse data";
     console.error(error);
@@ -1334,19 +1333,6 @@ async function fetchJson(path, options = {}) {
     const cached = await cachedJsonResponse(path);
     if (cached) return cached.json();
     throw error;
-  }
-}
-
-async function prefetchAllPoolData() {
-  if (!("caches" in window) || !state.metadata?.pools) return;
-  const paths = state.metadata.pools.map((pool) => dataUrl(`${DATA_ROOT}/${safeFilename(pool.id)}.json`));
-  for (const path of paths) {
-    fetch(path)
-      .then((response) => {
-        if (response.ok) return cacheJsonResponse(path, response);
-        return null;
-      })
-      .catch(() => null);
   }
 }
 
