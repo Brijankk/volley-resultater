@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-11-30T03:42:16+00:00",
+    "exported_at": "2026-12-01T07:41:30+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -22,6 +22,19 @@
     {
       "pool_id": "4141",
       "rank": 1,
+      "team_name": "ASV Elite",
+      "games_played": 6,
+      "games_won": 4,
+      "games_lost": 2,
+      "sets_won": 13,
+      "sets_lost": 6,
+      "balls_won": 455,
+      "balls_lost": 361,
+      "points": 12
+    },
+    {
+      "pool_id": "4141",
+      "rank": 2,
       "team_name": "Middelfart VK",
       "games_played": 4,
       "games_won": 4,
@@ -34,7 +47,7 @@
     },
     {
       "pool_id": "4141",
-      "rank": 2,
+      "rank": 3,
       "team_name": "VK Vestsjælland",
       "games_played": 4,
       "games_won": 4,
@@ -44,19 +57,6 @@
       "balls_won": 360,
       "balls_lost": 305,
       "points": 11
-    },
-    {
-      "pool_id": "4141",
-      "rank": 3,
-      "team_name": "ASV Elite",
-      "games_played": 5,
-      "games_won": 3,
-      "games_lost": 2,
-      "sets_won": 10,
-      "sets_lost": 6,
-      "balls_won": 380,
-      "balls_lost": 314,
-      "points": 9
     },
     {
       "pool_id": "4141",
@@ -87,19 +87,6 @@
     {
       "pool_id": "4141",
       "rank": 6,
-      "team_name": "Odense Volleyball",
-      "games_played": 2,
-      "games_won": 2,
-      "games_lost": 0,
-      "sets_won": 6,
-      "sets_lost": 2,
-      "balls_won": 183,
-      "balls_lost": 163,
-      "points": 5
-    },
-    {
-      "pool_id": "4141",
-      "rank": 7,
       "team_name": "Nordenskov UIF",
       "games_played": 2,
       "games_won": 2,
@@ -108,6 +95,19 @@
       "sets_lost": 3,
       "balls_won": 200,
       "balls_lost": 170,
+      "points": 5
+    },
+    {
+      "pool_id": "4141",
+      "rank": 7,
+      "team_name": "Odense Volleyball",
+      "games_played": 3,
+      "games_won": 2,
+      "games_lost": 1,
+      "sets_won": 6,
+      "sets_lost": 5,
+      "balls_won": 230,
+      "balls_lost": 238,
       "points": 5
     },
     {
@@ -802,16 +802,16 @@
       "address": "Elmelundsvej 10 5200 Odense V Danmark",
       "referee1": "Michael Andersen",
       "referee2": "Tim Poulsen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 0,
+      "result_away_sets": 3,
+      "home_points": 0,
+      "away_points": 3,
+      "home_balls1": 13,
+      "away_balls1": 25,
+      "home_balls2": 16,
+      "away_balls2": 25,
+      "home_balls3": 18,
+      "away_balls3": 25,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -2906,6 +2906,20 @@
     },
     {
       "date": "2026-11-01T13:30:00",
+      "team": "Ikast KFUM",
+      "points": 3,
+      "cumulative_points": 3,
+      "game_number": 1
+    },
+    {
+      "date": "2026-11-01T13:30:00",
+      "team": "Nordenskov UIF",
+      "points": 2,
+      "cumulative_points": 2,
+      "game_number": 1
+    },
+    {
+      "date": "2026-11-01T13:30:00",
       "team": "Amager Volley",
       "points": 1,
       "cumulative_points": 1,
@@ -2919,18 +2933,11 @@
       "game_number": 4
     },
     {
-      "date": "2026-11-01T13:30:00",
-      "team": "Nordenskov UIF",
-      "points": 2,
-      "cumulative_points": 2,
-      "game_number": 1
-    },
-    {
-      "date": "2026-11-01T13:30:00",
-      "team": "Ikast KFUM",
+      "date": "2026-11-01T14:30:00",
+      "team": "ASV Elite",
       "points": 3,
-      "cumulative_points": 3,
-      "game_number": 1
+      "cumulative_points": 9,
+      "game_number": 3
     },
     {
       "date": "2026-11-01T14:30:00",
@@ -2938,13 +2945,6 @@
       "points": 0,
       "cumulative_points": 1,
       "game_number": 2
-    },
-    {
-      "date": "2026-11-01T14:30:00",
-      "team": "ASV Elite",
-      "points": 3,
-      "cumulative_points": 9,
-      "game_number": 3
     },
     {
       "date": "2026-11-01T19:00:00",
@@ -2962,13 +2962,6 @@
     },
     {
       "date": "2026-11-06T19:30:00",
-      "team": "Ikast KFUM",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 2
-    },
-    {
-      "date": "2026-11-06T19:30:00",
       "team": "ASV Elite",
       "points": 0,
       "cumulative_points": 9,
@@ -2980,6 +2973,13 @@
       "points": 0,
       "cumulative_points": 1,
       "game_number": 3
+    },
+    {
+      "date": "2026-11-06T19:30:00",
+      "team": "Ikast KFUM",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 2
     },
     {
       "date": "2026-11-06T19:30:00",
@@ -3004,17 +3004,17 @@
     },
     {
       "date": "2026-11-07T17:00:00",
-      "team": "Holte IF",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 3
-    },
-    {
-      "date": "2026-11-07T17:00:00",
       "team": "Odense Volleyball",
       "points": 3,
       "cumulative_points": 3,
       "game_number": 1
+    },
+    {
+      "date": "2026-11-07T17:00:00",
+      "team": "Holte IF",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 3
     },
     {
       "date": "2026-11-07T18:00:00",
@@ -3036,20 +3036,6 @@
       "points": 0,
       "cumulative_points": 9,
       "game_number": 5
-    },
-    {
-      "date": "2026-11-19T19:30:00",
-      "team": "Holte IF",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-19T19:30:00",
-      "team": "Middelfart VK",
-      "points": 3,
-      "cumulative_points": 8,
-      "game_number": 3
     },
     {
       "date": "2026-11-19T19:30:00",
@@ -3059,11 +3045,18 @@
       "game_number": 4
     },
     {
-      "date": "2026-11-19T20:30:00",
-      "team": "Hvidovre VK",
-      "points": 1,
-      "cumulative_points": 3,
+      "date": "2026-11-19T19:30:00",
+      "team": "Holte IF",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 4
+    },
+    {
+      "date": "2026-11-19T19:30:00",
+      "team": "Middelfart VK",
+      "points": 3,
+      "cumulative_points": 8,
+      "game_number": 3
     },
     {
       "date": "2026-11-19T20:30:00",
@@ -3073,11 +3066,11 @@
       "game_number": 2
     },
     {
-      "date": "2026-11-20T19:30:00",
-      "team": "Ikast KFUM",
-      "points": 0,
-      "cumulative_points": 6,
-      "game_number": 3
+      "date": "2026-11-19T20:30:00",
+      "team": "Hvidovre VK",
+      "points": 1,
+      "cumulative_points": 3,
+      "game_number": 4
     },
     {
       "date": "2026-11-20T19:30:00",
@@ -3085,6 +3078,13 @@
       "points": 3,
       "cumulative_points": 11,
       "game_number": 4
+    },
+    {
+      "date": "2026-11-20T19:30:00",
+      "team": "Ikast KFUM",
+      "points": 0,
+      "cumulative_points": 6,
+      "game_number": 3
     },
     {
       "date": "2026-11-22T17:30:00",
@@ -3130,17 +3130,31 @@
     },
     {
       "date": "2026-11-27T19:30:00",
+      "team": "Amager Volley",
+      "points": 0,
+      "cumulative_points": 4,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-27T19:30:00",
       "team": "Middelfart VK",
       "points": 3,
       "cumulative_points": 11,
       "game_number": 4
     },
     {
-      "date": "2026-11-27T19:30:00",
-      "team": "Amager Volley",
+      "date": "2026-11-30T19:30:00",
+      "team": "Odense Volleyball",
       "points": 0,
-      "cumulative_points": 4,
-      "game_number": 5
+      "cumulative_points": 5,
+      "game_number": 3
+    },
+    {
+      "date": "2026-11-30T19:30:00",
+      "team": "ASV Elite",
+      "points": 3,
+      "cumulative_points": 12,
+      "game_number": 6
     }
   ],
   "result_matrix": {
@@ -3241,7 +3255,7 @@
       "VK Vestsjælland": ""
     },
     "Odense Volleyball": {
-      "ASV Elite": "",
+      "ASV Elite": "0-3",
       "Amager Volley": "",
       "Gentofte Volley": "",
       "Holte IF": "",
