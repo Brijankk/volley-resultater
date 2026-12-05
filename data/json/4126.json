@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-05T03:42:56+00:00",
+    "exported_at": "2026-12-05T12:04:04+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -100,6 +100,19 @@
     {
       "pool_id": "4126",
       "rank": 7,
+      "team_name": "DHV Odense.3",
+      "games_played": 5,
+      "games_won": 1,
+      "games_lost": 4,
+      "sets_won": 5,
+      "sets_lost": 12,
+      "balls_won": 289,
+      "balls_lost": 380,
+      "points": 4
+    },
+    {
+      "pool_id": "4126",
+      "rank": 8,
       "team_name": "Hornsyld IF",
       "games_played": 5,
       "games_won": 1,
@@ -112,28 +125,15 @@
     },
     {
       "pool_id": "4126",
-      "rank": 8,
-      "team_name": "DHV Odense.3",
-      "games_played": 4,
-      "games_won": 0,
-      "games_lost": 4,
-      "sets_won": 2,
-      "sets_lost": 12,
-      "balls_won": 214,
-      "balls_lost": 333,
-      "points": 1
-    },
-    {
-      "pool_id": "4126",
       "rank": 9,
       "team_name": "Volleyball Esbjerg.2",
-      "games_played": 6,
+      "games_played": 7,
       "games_won": 0,
-      "games_lost": 6,
+      "games_lost": 7,
       "sets_won": 1,
-      "sets_lost": 18,
-      "balls_won": 302,
-      "balls_lost": 469,
+      "sets_lost": 21,
+      "balls_won": 349,
+      "balls_lost": 544,
       "points": 0
     }
   ],
@@ -876,16 +876,16 @@
       "address": "Solbærvej 5 5260 Odense S Danmark",
       "referee1": "Bruno Schmidt Bennedsen",
       "referee2": "Morten Andersen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 3,
+      "result_away_sets": 0,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 25,
+      "away_balls1": 16,
+      "home_balls2": 25,
+      "away_balls2": 10,
+      "home_balls3": 25,
+      "away_balls3": 21,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -2546,17 +2546,17 @@
     },
     {
       "date": "2026-11-14T13:00:00",
-      "team": "Aarhus 1900",
-      "points": 3,
-      "cumulative_points": 9,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-14T13:00:00",
       "team": "Volleyball Esbjerg.2",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 5
+    },
+    {
+      "date": "2026-11-14T13:00:00",
+      "team": "Aarhus 1900",
+      "points": 3,
+      "cumulative_points": 9,
+      "game_number": 4
     },
     {
       "date": "2026-11-21T13:00:00",
@@ -2567,10 +2567,10 @@
     },
     {
       "date": "2026-11-21T13:00:00",
-      "team": "Sønderborg VK",
-      "points": 1,
-      "cumulative_points": 10,
-      "game_number": 5
+      "team": "DHV Odense.3",
+      "points": 0,
+      "cumulative_points": 1,
+      "game_number": 4
     },
     {
       "date": "2026-11-21T13:00:00",
@@ -2581,10 +2581,10 @@
     },
     {
       "date": "2026-11-21T13:00:00",
-      "team": "DHV Odense.3",
-      "points": 0,
-      "cumulative_points": 1,
-      "game_number": 4
+      "team": "Sønderborg VK",
+      "points": 1,
+      "cumulative_points": 10,
+      "game_number": 5
     },
     {
       "date": "2026-11-22T10:00:00",
@@ -2616,17 +2616,31 @@
     },
     {
       "date": "2026-11-29T13:00:00",
+      "team": "Aarhus 1900",
+      "points": 3,
+      "cumulative_points": 15,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-29T13:00:00",
       "team": "Sønderborg VK",
       "points": 0,
       "cumulative_points": 10,
       "game_number": 6
     },
     {
-      "date": "2026-11-29T13:00:00",
-      "team": "Aarhus 1900",
+      "date": "2026-12-05T11:00:00",
+      "team": "DHV Odense.3",
       "points": 3,
-      "cumulative_points": 15,
-      "game_number": 6
+      "cumulative_points": 4,
+      "game_number": 5
+    },
+    {
+      "date": "2026-12-05T11:00:00",
+      "team": "Volleyball Esbjerg.2",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 7
     }
   ],
   "result_matrix": {
@@ -2650,7 +2664,7 @@
       "Nordenskov UIF": "",
       "Odense Volleyball 3": "",
       "Sønderborg VK": "",
-      "Volleyball Esbjerg.2": ""
+      "Volleyball Esbjerg.2": "3-0"
     },
     "Funder GF": {
       "Aarhus 1900": "",

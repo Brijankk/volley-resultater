@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-05T03:42:56+00:00",
+    "exported_at": "2026-12-05T12:04:04+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -23,18 +23,31 @@
       "pool_id": "4124",
       "rank": 1,
       "team_name": "VK Vendsyssel",
-      "games_played": 6,
+      "games_played": 7,
       "games_won": 6,
-      "games_lost": 0,
+      "games_lost": 1,
       "sets_won": 18,
-      "sets_lost": 3,
-      "balls_won": 511,
-      "balls_lost": 417,
+      "sets_lost": 6,
+      "balls_won": 579,
+      "balls_lost": 495,
       "points": 18
     },
     {
       "pool_id": "4124",
       "rank": 2,
+      "team_name": "Aalborg Volleyball.2",
+      "games_played": 6,
+      "games_won": 5,
+      "games_lost": 1,
+      "sets_won": 16,
+      "sets_lost": 5,
+      "balls_won": 506,
+      "balls_lost": 431,
+      "points": 15
+    },
+    {
+      "pool_id": "4124",
+      "rank": 3,
       "team_name": "Aabyhøj IF",
       "games_played": 6,
       "games_won": 5,
@@ -44,19 +57,6 @@
       "balls_won": 525,
       "balls_lost": 476,
       "points": 15
-    },
-    {
-      "pool_id": "4124",
-      "rank": 3,
-      "team_name": "Aalborg Volleyball.2",
-      "games_played": 5,
-      "games_won": 4,
-      "games_lost": 1,
-      "sets_won": 13,
-      "sets_lost": 5,
-      "balls_won": 428,
-      "balls_lost": 363,
-      "points": 12
     },
     {
       "pool_id": "4124",
@@ -976,16 +976,16 @@
       "address": "Annebergvej 48 9000 Aalborg Danmark",
       "referee1": "Søren Madsen",
       "referee2": "Sten Storgaard",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 3,
+      "result_away_sets": 0,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 25,
+      "away_balls1": 23,
+      "home_balls2": 25,
+      "away_balls2": 19,
+      "home_balls3": 28,
+      "away_balls3": 26,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -2906,23 +2906,16 @@
     },
     {
       "date": "2026-10-10T10:00:00",
-      "team": "Aalborg Volleyball.3",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-10T10:00:00",
       "team": "VK Raptus.2",
       "points": 3,
       "cumulative_points": 6,
       "game_number": 2
     },
     {
-      "date": "2026-10-10T12:00:00",
-      "team": "Aalborg Volleyball.2",
-      "points": 3,
-      "cumulative_points": 6,
+      "date": "2026-10-10T10:00:00",
+      "team": "Aalborg Volleyball.3",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 2
     },
     {
@@ -2933,10 +2926,10 @@
       "game_number": 2
     },
     {
-      "date": "2026-10-10T16:00:00",
-      "team": "Aabyhøj IF",
-      "points": 0,
-      "cumulative_points": 3,
+      "date": "2026-10-10T12:00:00",
+      "team": "Aalborg Volleyball.2",
+      "points": 3,
+      "cumulative_points": 6,
       "game_number": 2
     },
     {
@@ -2944,6 +2937,13 @@
       "team": "VK Vendsyssel",
       "points": 3,
       "cumulative_points": 6,
+      "game_number": 2
+    },
+    {
+      "date": "2026-10-10T16:00:00",
+      "team": "Aabyhøj IF",
+      "points": 0,
+      "cumulative_points": 3,
       "game_number": 2
     },
     {
@@ -2976,20 +2976,6 @@
     },
     {
       "date": "2026-10-24T12:00:00",
-      "team": "Aalborg Volleyball.3",
-      "points": 1,
-      "cumulative_points": 1,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-24T12:00:00",
-      "team": "Aabyhøj IF",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-24T12:00:00",
       "team": "VK Raptus.2",
       "points": 0,
       "cumulative_points": 6,
@@ -3000,6 +2986,20 @@
       "team": "VK Vendsyssel",
       "points": 3,
       "cumulative_points": 9,
+      "game_number": 3
+    },
+    {
+      "date": "2026-10-24T12:00:00",
+      "team": "Aalborg Volleyball.3",
+      "points": 1,
+      "cumulative_points": 1,
+      "game_number": 3
+    },
+    {
+      "date": "2026-10-24T12:00:00",
+      "team": "Aabyhøj IF",
+      "points": 3,
+      "cumulative_points": 6,
       "game_number": 3
     },
     {
@@ -3046,30 +3046,30 @@
     },
     {
       "date": "2026-10-31T14:00:00",
-      "team": "ASV Aarhus.3",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 4
-    },
-    {
-      "date": "2026-10-31T14:00:00",
       "team": "Aabyhøj IF",
       "points": 3,
       "cumulative_points": 9,
       "game_number": 4
     },
     {
-      "date": "2026-11-04T20:00:00",
-      "team": "Silkeborg KFUM",
+      "date": "2026-10-31T14:00:00",
+      "team": "ASV Aarhus.3",
       "points": 0,
-      "cumulative_points": 6,
-      "game_number": 5
+      "cumulative_points": 3,
+      "game_number": 4
     },
     {
       "date": "2026-11-04T20:00:00",
       "team": "Aabyhøj IF",
       "points": 3,
       "cumulative_points": 12,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-04T20:00:00",
+      "team": "Silkeborg KFUM",
+      "points": 0,
+      "cumulative_points": 6,
       "game_number": 5
     },
     {
@@ -3112,13 +3112,6 @@
       "team": "ASV Aarhus.3",
       "points": 0,
       "cumulative_points": 3,
-      "game_number": 5
-    },
-    {
-      "date": "2026-11-10T20:00:00",
-      "team": "SKF KFUM",
-      "points": 3,
-      "cumulative_points": 12,
       "game_number": 5
     },
     {
@@ -3127,6 +3120,13 @@
       "points": 1,
       "cumulative_points": 4,
       "game_number": 3
+    },
+    {
+      "date": "2026-11-10T20:00:00",
+      "team": "SKF KFUM",
+      "points": 3,
+      "cumulative_points": 12,
+      "game_number": 5
     },
     {
       "date": "2026-11-14T14:00:00",
@@ -3158,17 +3158,17 @@
     },
     {
       "date": "2026-11-21T12:00:00",
-      "team": "VK Raptus.2",
-      "points": 0,
-      "cumulative_points": 6,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-21T12:00:00",
       "team": "VK Vendsyssel",
       "points": 3,
       "cumulative_points": 18,
       "game_number": 6
+    },
+    {
+      "date": "2026-11-21T12:00:00",
+      "team": "VK Raptus.2",
+      "points": 0,
+      "cumulative_points": 6,
+      "game_number": 4
     },
     {
       "date": "2026-11-22T11:00:00",
@@ -3182,13 +3182,6 @@
       "team": "ASV Aarhus.3",
       "points": 0,
       "cumulative_points": 3,
-      "game_number": 6
-    },
-    {
-      "date": "2026-11-22T11:00:00",
-      "team": "SKF KFUM",
-      "points": 0,
-      "cumulative_points": 12,
       "game_number": 6
     },
     {
@@ -3199,6 +3192,13 @@
       "game_number": 5
     },
     {
+      "date": "2026-11-22T11:00:00",
+      "team": "SKF KFUM",
+      "points": 0,
+      "cumulative_points": 12,
+      "game_number": 6
+    },
+    {
       "date": "2026-11-22T16:00:00",
       "team": "Aalborg Volleyball.3",
       "points": 0,
@@ -3214,17 +3214,31 @@
     },
     {
       "date": "2026-11-29T10:00:00",
+      "team": "Skive FVK",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-29T10:00:00",
       "team": "Aalborg Volleyball.3",
       "points": 3,
       "cumulative_points": 4,
       "game_number": 6
     },
     {
-      "date": "2026-11-29T10:00:00",
-      "team": "Skive FVK",
-      "points": 0,
-      "cumulative_points": 3,
+      "date": "2026-12-05T10:00:00",
+      "team": "Aalborg Volleyball.2",
+      "points": 3,
+      "cumulative_points": 15,
       "game_number": 6
+    },
+    {
+      "date": "2026-12-05T10:00:00",
+      "team": "VK Vendsyssel",
+      "points": 0,
+      "cumulative_points": 18,
+      "game_number": 7
     }
   ],
   "result_matrix": {
@@ -3262,7 +3276,7 @@
       "Silkeborg KFUM": "3-1",
       "Skive FVK": "",
       "VK Raptus.2": "",
-      "VK Vendsyssel": ""
+      "VK Vendsyssel": "3-0"
     },
     "Aalborg Volleyball.3": {
       "ASV Aarhus.3": "",
