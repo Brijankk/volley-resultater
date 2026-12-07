@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-07T03:28:27+00:00",
+    "exported_at": "2026-12-07T22:59:02+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -22,14 +22,14 @@
     {
       "pool_id": "4127",
       "rank": 1,
-      "team_name": "Skovbakken",
-      "games_played": 6,
+      "team_name": "VK Vendsyssel",
+      "games_played": 7,
       "games_won": 5,
-      "games_lost": 1,
-      "sets_won": 17,
-      "sets_lost": 7,
-      "balls_won": 543,
-      "balls_lost": 513,
+      "games_lost": 2,
+      "sets_won": 18,
+      "sets_lost": 6,
+      "balls_won": 550,
+      "balls_lost": 455,
       "points": 16
     },
     {
@@ -48,6 +48,19 @@
     {
       "pool_id": "4127",
       "rank": 3,
+      "team_name": "Skovbakken",
+      "games_played": 7,
+      "games_won": 5,
+      "games_lost": 2,
+      "sets_won": 17,
+      "sets_lost": 10,
+      "balls_won": 592,
+      "balls_lost": 588,
+      "points": 16
+    },
+    {
+      "pool_id": "4127",
+      "rank": 4,
       "team_name": "VK Raptus",
       "games_played": 6,
       "games_won": 5,
@@ -57,19 +70,6 @@
       "balls_won": 518,
       "balls_lost": 414,
       "points": 15
-    },
-    {
-      "pool_id": "4127",
-      "rank": 4,
-      "team_name": "VK Vendsyssel",
-      "games_played": 6,
-      "games_won": 4,
-      "games_lost": 2,
-      "sets_won": 15,
-      "sets_lost": 6,
-      "balls_won": 475,
-      "balls_lost": 406,
-      "points": 13
     },
     {
       "pool_id": "4127",
@@ -1121,16 +1121,16 @@
       "address": "Sdr Ringgade 83 Jerslev J 9740 Jerslev J Danmark",
       "referee1": "Bruno Schmidt Bennedsen",
       "referee2": "Flemming Kjerulff Munk",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 3,
+      "result_away_sets": 0,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 25,
+      "away_balls1": 14,
+      "home_balls2": 25,
+      "away_balls2": 15,
+      "home_balls3": 25,
+      "away_balls3": 20,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -2920,16 +2920,16 @@
     },
     {
       "date": "2026-10-10T10:00:00",
-      "team": "Hjerm FIF",
-      "points": 1,
-      "cumulative_points": 1,
+      "team": "Skovbakken",
+      "points": 3,
+      "cumulative_points": 6,
       "game_number": 2
     },
     {
       "date": "2026-10-10T10:00:00",
-      "team": "Skovbakken",
-      "points": 3,
-      "cumulative_points": 6,
+      "team": "Hjerm FIF",
+      "points": 1,
+      "cumulative_points": 1,
       "game_number": 2
     },
     {
@@ -2948,14 +2948,21 @@
     },
     {
       "date": "2026-10-10T18:30:00",
+      "team": "Aalborg Volleyball.3",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 2
+    },
+    {
+      "date": "2026-10-10T18:30:00",
       "team": "VK Raptus",
       "points": 3,
       "cumulative_points": 6,
       "game_number": 2
     },
     {
-      "date": "2026-10-10T18:30:00",
-      "team": "Aalborg Volleyball.3",
+      "date": "2026-10-18T10:00:00",
+      "team": "ASV Aarhus.3",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 2
@@ -2965,13 +2972,6 @@
       "team": "VK Raptus.2",
       "points": 3,
       "cumulative_points": 3,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-18T10:00:00",
-      "team": "ASV Aarhus.3",
-      "points": 0,
-      "cumulative_points": 0,
       "game_number": 2
     },
     {
@@ -2990,16 +2990,16 @@
     },
     {
       "date": "2026-10-24T14:00:00",
-      "team": "VK Vendsyssel",
-      "points": 3,
-      "cumulative_points": 7,
+      "team": "Aalborg Volleyball.3",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 3
     },
     {
       "date": "2026-10-24T14:00:00",
-      "team": "Aalborg Volleyball.3",
-      "points": 0,
-      "cumulative_points": 0,
+      "team": "VK Vendsyssel",
+      "points": 3,
+      "cumulative_points": 7,
       "game_number": 3
     },
     {
@@ -3018,16 +3018,16 @@
     },
     {
       "date": "2026-10-25T11:00:00",
-      "team": "Holstebro KFUM",
-      "points": 0,
-      "cumulative_points": 3,
+      "team": "Skovbakken",
+      "points": 3,
+      "cumulative_points": 9,
       "game_number": 3
     },
     {
       "date": "2026-10-25T11:00:00",
-      "team": "Skovbakken",
-      "points": 3,
-      "cumulative_points": 9,
+      "team": "Holstebro KFUM",
+      "points": 0,
+      "cumulative_points": 3,
       "game_number": 3
     },
     {
@@ -3046,9 +3046,9 @@
     },
     {
       "date": "2026-11-07T10:00:00",
-      "team": "VK Vendsyssel",
+      "team": "Holstebro KFUM",
       "points": 3,
-      "cumulative_points": 10,
+      "cumulative_points": 6,
       "game_number": 4
     },
     {
@@ -3057,13 +3057,6 @@
       "points": 0,
       "cumulative_points": 3,
       "game_number": 3
-    },
-    {
-      "date": "2026-11-07T10:00:00",
-      "team": "Holstebro KFUM",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 4
     },
     {
       "date": "2026-11-07T10:00:00",
@@ -3073,17 +3066,24 @@
       "game_number": 4
     },
     {
-      "date": "2026-11-07T12:00:00",
-      "team": "Skovbakken",
-      "points": 1,
+      "date": "2026-11-07T10:00:00",
+      "team": "VK Vendsyssel",
+      "points": 3,
       "cumulative_points": 10,
       "game_number": 4
     },
     {
       "date": "2026-11-07T12:00:00",
-      "team": "Randers VK",
-      "points": 0,
-      "cumulative_points": 9,
+      "team": "Aabyhøj IF",
+      "points": 3,
+      "cumulative_points": 10,
+      "game_number": 5
+    },
+    {
+      "date": "2026-11-07T12:00:00",
+      "team": "Skovbakken",
+      "points": 1,
+      "cumulative_points": 10,
       "game_number": 4
     },
     {
@@ -3095,10 +3095,10 @@
     },
     {
       "date": "2026-11-07T12:00:00",
-      "team": "Aabyhøj IF",
-      "points": 3,
-      "cumulative_points": 10,
-      "game_number": 5
+      "team": "Randers VK",
+      "points": 0,
+      "cumulative_points": 9,
+      "game_number": 4
     },
     {
       "date": "2026-11-08T14:30:00",
@@ -3144,15 +3144,15 @@
     },
     {
       "date": "2026-11-20T19:30:00",
-      "team": "VK Raptus.2",
-      "points": 1,
+      "team": "Aalborg Volleyball.3",
+      "points": 3,
       "cumulative_points": 4,
       "game_number": 5
     },
     {
       "date": "2026-11-20T19:30:00",
-      "team": "Aalborg Volleyball.3",
-      "points": 3,
+      "team": "VK Raptus.2",
+      "points": 1,
       "cumulative_points": 4,
       "game_number": 5
     },
@@ -3186,6 +3186,13 @@
     },
     {
       "date": "2026-11-22T14:00:00",
+      "team": "Aalborg Volleyball.3",
+      "points": 0,
+      "cumulative_points": 4,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-22T14:00:00",
       "team": "VK Raptus.2",
       "points": 0,
       "cumulative_points": 4,
@@ -3206,10 +3213,10 @@
       "game_number": 5
     },
     {
-      "date": "2026-11-22T14:00:00",
-      "team": "Aalborg Volleyball.3",
+      "date": "2026-11-30T19:30:00",
+      "team": "Holstebro KFUM",
       "points": 0,
-      "cumulative_points": 4,
+      "cumulative_points": 9,
       "game_number": 6
     },
     {
@@ -3220,13 +3227,6 @@
       "game_number": 6
     },
     {
-      "date": "2026-11-30T19:30:00",
-      "team": "Holstebro KFUM",
-      "points": 0,
-      "cumulative_points": 9,
-      "game_number": 6
-    },
-    {
       "date": "2026-12-05T15:00:00",
       "team": "VK Vendsyssel",
       "points": 3,
@@ -3270,17 +3270,31 @@
     },
     {
       "date": "2026-12-06T12:00:00",
+      "team": "Randers VK",
+      "points": 0,
+      "cumulative_points": 12,
+      "game_number": 6
+    },
+    {
+      "date": "2026-12-06T12:00:00",
       "team": "Skovbakken",
       "points": 3,
       "cumulative_points": 16,
       "game_number": 6
     },
     {
-      "date": "2026-12-06T12:00:00",
-      "team": "Randers VK",
+      "date": "2026-12-07T19:00:00",
+      "team": "VK Vendsyssel",
+      "points": 3,
+      "cumulative_points": 16,
+      "game_number": 7
+    },
+    {
+      "date": "2026-12-07T19:00:00",
+      "team": "Skovbakken",
       "points": 0,
-      "cumulative_points": 12,
-      "game_number": 6
+      "cumulative_points": 16,
+      "game_number": 7
     }
   ],
   "result_matrix": {
@@ -3399,7 +3413,7 @@
       "Hjerm FIF": "3-0",
       "Holstebro KFUM": "",
       "Randers VK": "",
-      "Skovbakken": "",
+      "Skovbakken": "3-0",
       "VK Raptus": "1-3",
       "VK Raptus.2": "",
       "VK Vendsyssel": ""
