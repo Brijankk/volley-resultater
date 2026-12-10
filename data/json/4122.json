@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "exported_at": "2026-12-10T00:12:09+00:00",
+    "exported_at": "2026-12-10T10:36:01+00:00",
     "scraper_version": "2.1.0",
-    "validation": false
+    "validation": true
   },
   "pool": {
     "id": "4122",
@@ -1177,7 +1177,7 @@
       "venue": "Himmelev Gym.",
       "court": "1",
       "address": "Herregårdsvej 30 4000 Roskilde Danmark",
-      "referee1": "Vakant dommer",
+      "referee1": "Yasir Saleh",
       "referee2": "Mads Hendrichsen",
       "result_home_sets": null,
       "result_away_sets": null,
@@ -1235,12 +1235,12 @@
       "venue": "Ishøj Idrætscenter",
       "court": "Hal 3 - 1",
       "address": "Vejledalen 17 2635 Ishøj Danmark",
-      "referee1": "Yasir Saleh",
+      "referee1": null,
       "referee2": "Vakant dommer",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
+      "result_home_sets": 3,
+      "result_away_sets": 0,
+      "home_points": 3,
+      "away_points": 0,
       "home_balls1": null,
       "away_balls1": null,
       "home_balls2": null,
@@ -1251,7 +1251,7 @@
       "away_balls4": null,
       "home_balls5": null,
       "away_balls5": null,
-      "result_note": "",
+      "result_note": "UHT",
       "starts_at_time_known": true
     },
     {
@@ -2864,28 +2864,14 @@
     },
     {
       "date": "2026-10-04T10:00:00",
-      "team": "VLI.2",
-      "points": 3,
-      "cumulative_points": 3,
+      "team": "KV 61",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 1
     },
     {
       "date": "2026-10-04T10:00:00",
-      "team": "KV 61",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 1
-    },
-    {
-      "date": "2026-10-04T12:00:00",
-      "team": "VK Holbæk",
-      "points": 1,
-      "cumulative_points": 1,
-      "game_number": 1
-    },
-    {
-      "date": "2026-10-04T12:00:00",
-      "team": "Gentofte Volley Wildcard",
+      "team": "VLI.2",
       "points": 3,
       "cumulative_points": 3,
       "game_number": 1
@@ -2899,10 +2885,31 @@
     },
     {
       "date": "2026-10-04T12:00:00",
+      "team": "Gentofte Volley Wildcard",
+      "points": 3,
+      "cumulative_points": 3,
+      "game_number": 1
+    },
+    {
+      "date": "2026-10-04T12:00:00",
       "team": "Lyngby-Gladsaxe Volley",
       "points": 3,
       "cumulative_points": 3,
       "game_number": 1
+    },
+    {
+      "date": "2026-10-04T12:00:00",
+      "team": "VK Holbæk",
+      "points": 1,
+      "cumulative_points": 1,
+      "game_number": 1
+    },
+    {
+      "date": "2026-10-11T10:00:00",
+      "team": "Lyngby-Gladsaxe Volley",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 2
     },
     {
       "date": "2026-10-11T10:00:00",
@@ -2916,13 +2923,6 @@
       "team": "Hvidovre VK.3",
       "points": 0,
       "cumulative_points": 0,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-11T10:00:00",
-      "team": "Lyngby-Gladsaxe Volley",
-      "points": 3,
-      "cumulative_points": 6,
       "game_number": 2
     },
     {
@@ -2969,6 +2969,13 @@
     },
     {
       "date": "2026-10-25T12:00:00",
+      "team": "Lyngby-Gladsaxe Volley",
+      "points": 3,
+      "cumulative_points": 9,
+      "game_number": 3
+    },
+    {
+      "date": "2026-10-25T12:00:00",
       "team": "VK Vestsjælland.2",
       "points": 3,
       "cumulative_points": 4,
@@ -2979,13 +2986,6 @@
       "team": "Himmelev VK",
       "points": 1,
       "cumulative_points": 1,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-25T12:00:00",
-      "team": "Lyngby-Gladsaxe Volley",
-      "points": 3,
-      "cumulative_points": 9,
       "game_number": 3
     },
     {
@@ -3004,30 +3004,30 @@
     },
     {
       "date": "2026-10-28T19:30:00",
-      "team": "Farum-Holte Wildcard",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-28T19:30:00",
       "team": "VK Holbæk",
       "points": 3,
       "cumulative_points": 7,
       "game_number": 3
     },
     {
-      "date": "2026-10-31T10:00:00",
-      "team": "VK Holbæk",
-      "points": 3,
-      "cumulative_points": 10,
-      "game_number": 4
+      "date": "2026-10-28T19:30:00",
+      "team": "Farum-Holte Wildcard",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 2
     },
     {
       "date": "2026-10-31T10:00:00",
       "team": "KV 61",
       "points": 1,
       "cumulative_points": 1,
+      "game_number": 4
+    },
+    {
+      "date": "2026-10-31T10:00:00",
+      "team": "VK Holbæk",
+      "points": 3,
+      "cumulative_points": 10,
       "game_number": 4
     },
     {
@@ -3127,20 +3127,6 @@
       "points": 0,
       "cumulative_points": 9,
       "game_number": 4
-    },
-    {
-      "date": "2026-11-08T12:00:00",
-      "team": "Farum-Holte Wildcard",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-08T12:00:00",
-      "team": "VK Holbæk",
-      "points": 0,
-      "cumulative_points": 10,
-      "game_number": 5
     },
     {
       "date": "2026-11-08T12:00:00",
@@ -3151,16 +3137,23 @@
     },
     {
       "date": "2026-11-08T12:00:00",
-      "team": "Himmelev VK",
+      "team": "VK Holbæk",
       "points": 0,
-      "cumulative_points": 1,
+      "cumulative_points": 10,
       "game_number": 5
     },
     {
-      "date": "2026-11-21T12:00:00",
-      "team": "Ishøj Volley",
+      "date": "2026-11-08T12:00:00",
+      "team": "Farum-Holte Wildcard",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 4
+    },
+    {
+      "date": "2026-11-08T12:00:00",
+      "team": "Himmelev VK",
       "points": 0,
-      "cumulative_points": 12,
+      "cumulative_points": 1,
       "game_number": 5
     },
     {
@@ -3169,6 +3162,13 @@
       "points": 3,
       "cumulative_points": 13,
       "game_number": 6
+    },
+    {
+      "date": "2026-11-21T12:00:00",
+      "team": "Ishøj Volley",
+      "points": 0,
+      "cumulative_points": 12,
+      "game_number": 5
     },
     {
       "date": "2026-11-22T09:00:00",
@@ -3200,23 +3200,16 @@
     },
     {
       "date": "2026-11-23T19:15:00",
-      "team": "Himmelev VK",
-      "points": 0,
-      "cumulative_points": 1,
-      "game_number": 6
-    },
-    {
-      "date": "2026-11-23T19:15:00",
       "team": "Gentofte Volley Wildcard",
       "points": 3,
       "cumulative_points": 15,
       "game_number": 5
     },
     {
-      "date": "2026-11-29T10:00:00",
-      "team": "KV 61",
-      "points": 1,
-      "cumulative_points": 2,
+      "date": "2026-11-23T19:15:00",
+      "team": "Himmelev VK",
+      "points": 0,
+      "cumulative_points": 1,
       "game_number": 6
     },
     {
@@ -3224,6 +3217,13 @@
       "team": "Hvidovre VK.3",
       "points": 3,
       "cumulative_points": 3,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-29T10:00:00",
+      "team": "KV 61",
+      "points": 1,
+      "cumulative_points": 2,
       "game_number": 6
     },
     {
@@ -3253,6 +3253,20 @@
       "points": 3,
       "cumulative_points": 9,
       "game_number": 6
+    },
+    {
+      "date": "2026-12-06T14:00:00",
+      "team": "Gentofte Volley Wildcard",
+      "points": 0,
+      "cumulative_points": 18,
+      "game_number": 7
+    },
+    {
+      "date": "2026-12-06T14:00:00",
+      "team": "VLI.2",
+      "points": 1,
+      "cumulative_points": 13,
+      "game_number": 7
     },
     {
       "date": "2026-12-06T14:00:00",
@@ -3269,17 +3283,10 @@
       "game_number": 7
     },
     {
-      "date": "2026-12-06T14:00:00",
-      "team": "Gentofte Volley Wildcard",
+      "date": "2026-12-06T15:00:00",
+      "team": "Hvidovre VK.3",
       "points": 0,
-      "cumulative_points": 18,
-      "game_number": 7
-    },
-    {
-      "date": "2026-12-06T14:00:00",
-      "team": "VLI.2",
-      "points": 1,
-      "cumulative_points": 13,
+      "cumulative_points": 3,
       "game_number": 7
     },
     {
@@ -3290,11 +3297,18 @@
       "game_number": 7
     },
     {
-      "date": "2026-12-06T15:00:00",
-      "team": "Hvidovre VK.3",
-      "points": 0,
-      "cumulative_points": 3,
+      "date": "2026-12-13T14:00:00",
+      "team": "Ishøj Volley",
+      "points": 3,
+      "cumulative_points": 18,
       "game_number": 7
+    },
+    {
+      "date": "2026-12-13T14:00:00",
+      "team": "VK Vestsjælland.2",
+      "points": 0,
+      "cumulative_points": 10,
+      "game_number": 8
     }
   ],
   "result_matrix": {
@@ -3355,7 +3369,7 @@
       "KV 61": "3-0",
       "Lyngby-Gladsaxe Volley": "",
       "VK Holbæk": "",
-      "VK Vestsjælland.2": "",
+      "VK Vestsjælland.2": "3-0",
       "VLI.2": ""
     },
     "KV 61": {
