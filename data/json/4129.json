@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-12T02:35:45+00:00",
+    "exported_at": "2026-12-12T12:02:53+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -23,14 +23,14 @@
       "pool_id": "4129",
       "rank": 1,
       "team_name": "ASV Aarhus.2",
-      "games_played": 7,
-      "games_won": 7,
+      "games_played": 8,
+      "games_won": 8,
       "games_lost": 0,
-      "sets_won": 21,
-      "sets_lost": 1,
-      "balls_won": 471,
-      "balls_lost": 310,
-      "points": 21
+      "sets_won": 24,
+      "sets_lost": 2,
+      "balls_won": 571,
+      "balls_lost": 389,
+      "points": 24
     },
     {
       "pool_id": "4129",
@@ -88,13 +88,13 @@
       "pool_id": "4129",
       "rank": 6,
       "team_name": "SIK Viborg",
-      "games_played": 7,
+      "games_played": 8,
       "games_won": 3,
-      "games_lost": 4,
-      "sets_won": 12,
-      "sets_lost": 15,
-      "balls_won": 576,
-      "balls_lost": 592,
+      "games_lost": 5,
+      "sets_won": 13,
+      "sets_lost": 18,
+      "balls_won": 655,
+      "balls_lost": 692,
       "points": 10
     },
     {
@@ -1179,18 +1179,18 @@
       "address": "Spættevej 2 8800 Viborg Danmark",
       "referee1": "Gunner Bendtsen",
       "referee2": "Birger Jensen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
+      "result_home_sets": 1,
+      "result_away_sets": 3,
+      "home_points": 0,
+      "away_points": 3,
+      "home_balls1": 12,
+      "away_balls1": 25,
+      "home_balls2": 18,
+      "away_balls2": 25,
+      "home_balls3": 27,
+      "away_balls3": 25,
+      "home_balls4": 22,
+      "away_balls4": 25,
       "home_balls5": null,
       "away_balls5": null,
       "result_note": "",
@@ -1236,7 +1236,7 @@
       "court": "1",
       "address": "Stadion Alle 2 B 7430 Ikast Danmark",
       "referee1": "Bruno Schmidt Bennedsen",
-      "referee2": "Per Vind Petersen",
+      "referee2": "Lars B. Nielsen",
       "result_home_sets": null,
       "result_away_sets": null,
       "home_points": null,
@@ -1264,8 +1264,8 @@
       "venue": "Aalborg Katedralskole",
       "court": "1",
       "address": "Skt. Jørgensgade 5 9000 Aalborg Danmark",
-      "referee1": "Gunner Bendtsen",
-      "referee2": "Ruslan Khodak",
+      "referee1": "Birger Jensen",
+      "referee2": "Gunner Bendtsen",
       "result_home_sets": null,
       "result_away_sets": null,
       "home_points": null,
@@ -2850,13 +2850,6 @@
     },
     {
       "date": "2026-10-04T12:00:00",
-      "team": "SIK Viborg",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 1
-    },
-    {
-      "date": "2026-10-04T12:00:00",
       "team": "Bedsted KFUM",
       "points": 1,
       "cumulative_points": 1,
@@ -2864,14 +2857,21 @@
     },
     {
       "date": "2026-10-04T12:00:00",
-      "team": "Ikast KFUM.2",
+      "team": "SIK Viborg",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 1
+    },
+    {
+      "date": "2026-10-04T12:00:00",
+      "team": "DHV Odense.2",
       "points": 3,
       "cumulative_points": 3,
       "game_number": 1
     },
     {
       "date": "2026-10-04T12:00:00",
-      "team": "DHV Odense.2",
+      "team": "Ikast KFUM.2",
       "points": 3,
       "cumulative_points": 3,
       "game_number": 1
@@ -2892,16 +2892,16 @@
     },
     {
       "date": "2026-10-07T18:30:00",
-      "team": "Ikast KFUM.2",
-      "points": 3,
-      "cumulative_points": 6,
+      "team": "Odense Volleyball",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 2
     },
     {
       "date": "2026-10-07T18:30:00",
-      "team": "Odense Volleyball",
-      "points": 0,
-      "cumulative_points": 0,
+      "team": "Ikast KFUM.2",
+      "points": 3,
+      "cumulative_points": 6,
       "game_number": 2
     },
     {
@@ -2934,17 +2934,17 @@
     },
     {
       "date": "2026-10-17T12:00:00",
-      "team": "ASV Aarhus.2",
-      "points": 3,
-      "cumulative_points": 3,
-      "game_number": 1
-    },
-    {
-      "date": "2026-10-17T12:00:00",
       "team": "Bedsted KFUM",
       "points": 0,
       "cumulative_points": 1,
       "game_number": 2
+    },
+    {
+      "date": "2026-10-17T12:00:00",
+      "team": "ASV Aarhus.2",
+      "points": 3,
+      "cumulative_points": 3,
+      "game_number": 1
     },
     {
       "date": "2026-10-24T12:30:00",
@@ -2976,15 +2976,15 @@
     },
     {
       "date": "2026-10-25T10:00:00",
-      "team": "SIK Viborg",
-      "points": 3,
+      "team": "Aalborg Volleyball.2",
+      "points": 0,
       "cumulative_points": 3,
       "game_number": 3
     },
     {
       "date": "2026-10-25T10:00:00",
-      "team": "Aalborg Volleyball.2",
-      "points": 0,
+      "team": "SIK Viborg",
+      "points": 3,
       "cumulative_points": 3,
       "game_number": 3
     },
@@ -3018,17 +3018,17 @@
     },
     {
       "date": "2026-10-31T19:00:00",
-      "team": "Odense Volleyball",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 4
-    },
-    {
-      "date": "2026-10-31T19:00:00",
       "team": "DHV Odense.2",
       "points": 3,
       "cumulative_points": 9,
       "game_number": 3
+    },
+    {
+      "date": "2026-10-31T19:00:00",
+      "team": "Odense Volleyball",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 4
     },
     {
       "date": "2026-11-01T14:00:00",
@@ -3130,30 +3130,30 @@
     },
     {
       "date": "2026-11-15T13:00:00",
-      "team": "SIK Viborg",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-15T13:00:00",
       "team": "Bedsted KFUM",
       "points": 1,
       "cumulative_points": 6,
       "game_number": 5
     },
     {
-      "date": "2026-11-21T13:00:00",
-      "team": "DSIO Odense",
+      "date": "2026-11-15T13:00:00",
+      "team": "SIK Viborg",
       "points": 3,
-      "cumulative_points": 12,
-      "game_number": 6
+      "cumulative_points": 6,
+      "game_number": 4
     },
     {
       "date": "2026-11-21T13:00:00",
       "team": "Aalborg Volleyball.2",
       "points": 0,
       "cumulative_points": 3,
+      "game_number": 6
+    },
+    {
+      "date": "2026-11-21T13:00:00",
+      "team": "DSIO Odense",
+      "points": 3,
+      "cumulative_points": 12,
       "game_number": 6
     },
     {
@@ -3200,17 +3200,17 @@
     },
     {
       "date": "2026-11-26T20:00:00",
-      "team": "SIK Viborg",
-      "points": 3,
-      "cumulative_points": 9,
-      "game_number": 6
-    },
-    {
-      "date": "2026-11-26T20:00:00",
       "team": "IF Lyseng",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 4
+    },
+    {
+      "date": "2026-11-26T20:00:00",
+      "team": "SIK Viborg",
+      "points": 3,
+      "cumulative_points": 9,
+      "game_number": 6
     },
     {
       "date": "2026-11-29T13:30:00",
@@ -3242,16 +3242,16 @@
     },
     {
       "date": "2026-12-05T11:00:00",
-      "team": "Bedsted KFUM",
-      "points": 0,
-      "cumulative_points": 9,
+      "team": "DSIO Odense",
+      "points": 3,
+      "cumulative_points": 15,
       "game_number": 7
     },
     {
       "date": "2026-12-05T11:00:00",
-      "team": "DSIO Odense",
-      "points": 3,
-      "cumulative_points": 15,
+      "team": "Bedsted KFUM",
+      "points": 0,
+      "cumulative_points": 9,
       "game_number": 7
     },
     {
@@ -3270,17 +3270,17 @@
     },
     {
       "date": "2026-12-05T13:00:00",
-      "team": "DHV Odense.2",
-      "points": 1,
-      "cumulative_points": 16,
-      "game_number": 7
-    },
-    {
-      "date": "2026-12-05T13:00:00",
       "team": "IF Lyseng",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 6
+    },
+    {
+      "date": "2026-12-05T13:00:00",
+      "team": "DHV Odense.2",
+      "points": 1,
+      "cumulative_points": 16,
+      "game_number": 7
     },
     {
       "date": "2026-12-06T14:00:00",
@@ -3298,17 +3298,31 @@
     },
     {
       "date": "2026-12-06T15:30:00",
+      "team": "Aalborg Volleyball.2",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 7
+    },
+    {
+      "date": "2026-12-06T15:30:00",
       "team": "ASV Aarhus.2",
       "points": 3,
       "cumulative_points": 21,
       "game_number": 7
     },
     {
-      "date": "2026-12-06T15:30:00",
-      "team": "Aalborg Volleyball.2",
+      "date": "2026-12-12T10:00:00",
+      "team": "SIK Viborg",
       "points": 0,
-      "cumulative_points": 3,
-      "game_number": 7
+      "cumulative_points": 10,
+      "game_number": 8
+    },
+    {
+      "date": "2026-12-12T10:00:00",
+      "team": "ASV Aarhus.2",
+      "points": 3,
+      "cumulative_points": 24,
+      "game_number": 8
     }
   ],
   "result_matrix": {
@@ -3409,7 +3423,7 @@
       "Volleyball Esbjerg": ""
     },
     "SIK Viborg": {
-      "ASV Aarhus.2": "",
+      "ASV Aarhus.2": "1-3",
       "Aalborg Volleyball.2": "3-1",
       "Bedsted KFUM": "",
       "DHV Odense.2": "0-3",
