@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-12T12:02:53+00:00",
+    "exported_at": "2026-12-13T01:17:12+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -88,31 +88,57 @@
       "pool_id": "4119",
       "rank": 6,
       "team_name": "Aarhus 1900",
-      "games_played": 6,
+      "games_played": 7,
       "games_won": 2,
-      "games_lost": 4,
-      "sets_won": 8,
-      "sets_lost": 13,
-      "balls_won": 469,
-      "balls_lost": 494,
+      "games_lost": 5,
+      "sets_won": 9,
+      "sets_lost": 16,
+      "balls_won": 558,
+      "balls_lost": 593,
       "points": 7
     },
     {
       "pool_id": "4119",
       "rank": 7,
       "team_name": "ASV Aarhus.2",
-      "games_played": 7,
+      "games_played": 8,
       "games_won": 2,
-      "games_lost": 5,
-      "sets_won": 9,
-      "sets_lost": 15,
-      "balls_won": 526,
-      "balls_lost": 577,
-      "points": 6
+      "games_lost": 6,
+      "sets_won": 11,
+      "sets_lost": 18,
+      "balls_won": 623,
+      "balls_lost": 681,
+      "points": 7
     },
     {
       "pool_id": "4119",
       "rank": 8,
+      "team_name": "Kolding VK",
+      "games_played": 7,
+      "games_won": 2,
+      "games_lost": 5,
+      "sets_won": 6,
+      "sets_lost": 17,
+      "balls_won": 457,
+      "balls_lost": 538,
+      "points": 6
+    },
+    {
+      "pool_id": "4119",
+      "rank": 9,
+      "team_name": "Bedsted KFUM",
+      "games_played": 5,
+      "games_won": 1,
+      "games_lost": 4,
+      "sets_won": 6,
+      "sets_lost": 13,
+      "balls_won": 398,
+      "balls_lost": 454,
+      "points": 4
+    },
+    {
+      "pool_id": "4119",
+      "rank": 10,
       "team_name": "Ikast KFUM.2",
       "games_played": 5,
       "games_won": 1,
@@ -122,32 +148,6 @@
       "balls_won": 429,
       "balls_lost": 448,
       "points": 3
-    },
-    {
-      "pool_id": "4119",
-      "rank": 9,
-      "team_name": "Kolding VK",
-      "games_played": 6,
-      "games_won": 1,
-      "games_lost": 5,
-      "sets_won": 3,
-      "sets_lost": 15,
-      "balls_won": 353,
-      "balls_lost": 441,
-      "points": 3
-    },
-    {
-      "pool_id": "4119",
-      "rank": 10,
-      "team_name": "Bedsted KFUM",
-      "games_played": 4,
-      "games_won": 0,
-      "games_lost": 4,
-      "sets_won": 3,
-      "sets_lost": 12,
-      "balls_won": 299,
-      "balls_lost": 365,
-      "points": 1
     }
   ],
   "bracket": [],
@@ -1034,20 +1034,20 @@
       "address": "Seestvej 6 6000 Kolding Danmark",
       "referee1": "Julie Molin de Blanck",
       "referee2": "Per Vind Petersen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
-      "home_balls5": null,
-      "away_balls5": null,
+      "result_home_sets": 3,
+      "result_away_sets": 2,
+      "home_points": 3,
+      "away_points": 1,
+      "home_balls1": 21,
+      "away_balls1": 25,
+      "home_balls2": 25,
+      "away_balls2": 21,
+      "home_balls3": 18,
+      "away_balls3": 25,
+      "home_balls4": 25,
+      "away_balls4": 19,
+      "home_balls5": 15,
+      "away_balls5": 7,
       "result_note": "",
       "starts_at_time_known": true
     },
@@ -1063,18 +1063,18 @@
       "address": "Ved Stadion 7 7755 Bedsted Thy Danmark",
       "referee1": "Bruno Schmidt Bennedsen",
       "referee2": "Sander Madsen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
+      "result_home_sets": 3,
+      "result_away_sets": 1,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 23,
+      "away_balls1": 25,
+      "home_balls2": 25,
+      "away_balls2": 19,
+      "home_balls3": 25,
+      "away_balls3": 21,
+      "home_balls4": 26,
+      "away_balls4": 24,
       "home_balls5": null,
       "away_balls5": null,
       "result_note": "",
@@ -2892,24 +2892,17 @@
     },
     {
       "date": "2026-10-17T14:00:00",
-      "team": "ASV Aarhus.2",
-      "points": 3,
-      "cumulative_points": 3,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-17T14:00:00",
       "team": "Bedsted KFUM",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 1
     },
     {
-      "date": "2026-10-24T10:00:00",
-      "team": "VK Raptus",
+      "date": "2026-10-17T14:00:00",
+      "team": "ASV Aarhus.2",
       "points": 3,
-      "cumulative_points": 7,
-      "game_number": 3
+      "cumulative_points": 3,
+      "game_number": 2
     },
     {
       "date": "2026-10-24T10:00:00",
@@ -2917,6 +2910,13 @@
       "points": 0,
       "cumulative_points": 3,
       "game_number": 2
+    },
+    {
+      "date": "2026-10-24T10:00:00",
+      "team": "VK Raptus",
+      "points": 3,
+      "cumulative_points": 7,
+      "game_number": 3
     },
     {
       "date": "2026-10-24T12:00:00",
@@ -2934,30 +2934,30 @@
     },
     {
       "date": "2026-10-25T16:00:00",
-      "team": "Kolding VK",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-25T16:00:00",
       "team": "Aalborg Volleyball",
       "points": 3,
       "cumulative_points": 6,
       "game_number": 2
     },
     {
-      "date": "2026-10-28T20:30:00",
-      "team": "Ikast KFUM.2",
+      "date": "2026-10-25T16:00:00",
+      "team": "Kolding VK",
       "points": 0,
       "cumulative_points": 0,
-      "game_number": 1
+      "game_number": 3
     },
     {
       "date": "2026-10-28T20:30:00",
       "team": "Aarhus 1900",
       "points": 3,
       "cumulative_points": 3,
+      "game_number": 1
+    },
+    {
+      "date": "2026-10-28T20:30:00",
+      "team": "Ikast KFUM.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 1
     },
     {
@@ -2972,13 +2972,6 @@
       "team": "Aarhus 1900",
       "points": 0,
       "cumulative_points": 3,
-      "game_number": 2
-    },
-    {
-      "date": "2026-10-31T12:30:00",
-      "team": "Randers VK",
-      "points": 3,
-      "cumulative_points": 6,
       "game_number": 2
     },
     {
@@ -2989,11 +2982,11 @@
       "game_number": 2
     },
     {
-      "date": "2026-10-31T15:30:00",
-      "team": "ASV Aarhus.2",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 4
+      "date": "2026-10-31T12:30:00",
+      "team": "Randers VK",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 2
     },
     {
       "date": "2026-10-31T15:30:00",
@@ -3003,11 +2996,11 @@
       "game_number": 3
     },
     {
-      "date": "2026-11-01T12:00:00",
-      "team": "Bedsted KFUM",
+      "date": "2026-10-31T15:30:00",
+      "team": "ASV Aarhus.2",
       "points": 0,
-      "cumulative_points": 0,
-      "game_number": 2
+      "cumulative_points": 3,
+      "game_number": 4
     },
     {
       "date": "2026-11-01T12:00:00",
@@ -3015,6 +3008,13 @@
       "points": 3,
       "cumulative_points": 9,
       "game_number": 3
+    },
+    {
+      "date": "2026-11-01T12:00:00",
+      "team": "Bedsted KFUM",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 2
     },
     {
       "date": "2026-11-01T16:00:00",
@@ -3102,13 +3102,6 @@
     },
     {
       "date": "2026-11-22T12:00:00",
-      "team": "Kolding VK",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 5
-    },
-    {
-      "date": "2026-11-22T12:00:00",
       "team": "VK Raptus",
       "points": 3,
       "cumulative_points": 13,
@@ -3129,6 +3122,13 @@
       "game_number": 4
     },
     {
+      "date": "2026-11-22T12:00:00",
+      "team": "Kolding VK",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 5
+    },
+    {
       "date": "2026-11-22T17:00:00",
       "team": "Aalborg Volleyball",
       "points": 3,
@@ -3144,17 +3144,17 @@
     },
     {
       "date": "2026-11-28T13:00:00",
-      "team": "Randers VK",
-      "points": 0,
-      "cumulative_points": 10,
-      "game_number": 5
-    },
-    {
-      "date": "2026-11-28T13:00:00",
       "team": "Aalborg Volleyball",
       "points": 3,
       "cumulative_points": 18,
       "game_number": 6
+    },
+    {
+      "date": "2026-11-28T13:00:00",
+      "team": "Randers VK",
+      "points": 0,
+      "cumulative_points": 10,
+      "game_number": 5
     },
     {
       "date": "2026-11-28T16:00:00",
@@ -3207,13 +3207,6 @@
     },
     {
       "date": "2026-12-06T16:00:00",
-      "team": "Kolding VK",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 6
-    },
-    {
-      "date": "2026-12-06T16:00:00",
       "team": "Nordenskov UIF.2",
       "points": 3,
       "cumulative_points": 12,
@@ -3225,6 +3218,13 @@
       "points": 3,
       "cumulative_points": 3,
       "game_number": 5
+    },
+    {
+      "date": "2026-12-06T16:00:00",
+      "team": "Kolding VK",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 6
     },
     {
       "date": "2026-12-06T17:30:00",
@@ -3242,17 +3242,45 @@
     },
     {
       "date": "2026-12-07T20:00:00",
+      "team": "Randers VK",
+      "points": 3,
+      "cumulative_points": 13,
+      "game_number": 6
+    },
+    {
+      "date": "2026-12-07T20:00:00",
       "team": "Aarhus 1900",
       "points": 1,
       "cumulative_points": 7,
       "game_number": 6
     },
     {
-      "date": "2026-12-07T20:00:00",
-      "team": "Randers VK",
+      "date": "2026-12-12T12:00:00",
+      "team": "ASV Aarhus.2",
+      "points": 1,
+      "cumulative_points": 7,
+      "game_number": 8
+    },
+    {
+      "date": "2026-12-12T12:00:00",
+      "team": "Kolding VK",
       "points": 3,
-      "cumulative_points": 13,
-      "game_number": 6
+      "cumulative_points": 6,
+      "game_number": 7
+    },
+    {
+      "date": "2026-12-12T15:00:00",
+      "team": "Bedsted KFUM",
+      "points": 3,
+      "cumulative_points": 4,
+      "game_number": 5
+    },
+    {
+      "date": "2026-12-12T15:00:00",
+      "team": "Aarhus 1900",
+      "points": 0,
+      "cumulative_points": 7,
+      "game_number": 7
     }
   ],
   "result_matrix": {
@@ -3295,7 +3323,7 @@
     "Bedsted KFUM": {
       "ASV Aarhus.2": "",
       "Aalborg Volleyball": "",
-      "Aarhus 1900": "",
+      "Aarhus 1900": "3-1",
       "Bedsted KFUM": "",
       "DHV Odense": "",
       "Ikast KFUM.2": "",
@@ -3329,7 +3357,7 @@
       "VK Raptus": "1-3"
     },
     "Kolding VK": {
-      "ASV Aarhus.2": "",
+      "ASV Aarhus.2": "3-2",
       "Aalborg Volleyball": "0-3",
       "Aarhus 1900": "",
       "Bedsted KFUM": "",
