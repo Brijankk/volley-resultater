@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-13T09:48:20+00:00",
+    "exported_at": "2026-12-14T01:06:06+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -48,6 +48,19 @@
     {
       "pool_id": "4128",
       "rank": 3,
+      "team_name": "Amager Volley",
+      "games_played": 8,
+      "games_won": 6,
+      "games_lost": 2,
+      "sets_won": 18,
+      "sets_lost": 13,
+      "balls_won": 690,
+      "balls_lost": 629,
+      "points": 18
+    },
+    {
+      "pool_id": "4128",
+      "rank": 4,
       "team_name": "VLI",
       "games_played": 8,
       "games_won": 4,
@@ -56,19 +69,6 @@
       "sets_lost": 14,
       "balls_won": 717,
       "balls_lost": 691,
-      "points": 15
-    },
-    {
-      "pool_id": "4128",
-      "rank": 4,
-      "team_name": "Amager Volley",
-      "games_played": 7,
-      "games_won": 5,
-      "games_lost": 2,
-      "sets_won": 15,
-      "sets_lost": 12,
-      "balls_won": 592,
-      "balls_lost": 551,
       "points": 15
     },
     {
@@ -100,6 +100,19 @@
     {
       "pool_id": "4128",
       "rank": 7,
+      "team_name": "Farum VK 2",
+      "games_played": 8,
+      "games_won": 3,
+      "games_lost": 5,
+      "sets_won": 10,
+      "sets_lost": 17,
+      "balls_won": 536,
+      "balls_lost": 626,
+      "points": 9
+    },
+    {
+      "pool_id": "4128",
+      "rank": 8,
       "team_name": "Lynge Uggeløse",
       "games_played": 8,
       "games_won": 2,
@@ -112,41 +125,28 @@
     },
     {
       "pool_id": "4128",
-      "rank": 8,
-      "team_name": "KV 61",
-      "games_played": 7,
-      "games_won": 2,
-      "games_lost": 5,
-      "sets_won": 9,
-      "sets_lost": 17,
-      "balls_won": 550,
-      "balls_lost": 600,
-      "points": 7
-    },
-    {
-      "pool_id": "4128",
       "rank": 9,
-      "team_name": "Farum VK 2",
-      "games_played": 7,
+      "team_name": "KV 61",
+      "games_played": 8,
       "games_won": 2,
-      "games_lost": 5,
-      "sets_won": 7,
-      "sets_lost": 16,
-      "balls_won": 444,
-      "balls_lost": 539,
-      "points": 6
+      "games_lost": 6,
+      "sets_won": 10,
+      "sets_lost": 20,
+      "balls_won": 628,
+      "balls_lost": 698,
+      "points": 7
     },
     {
       "pool_id": "4128",
       "rank": 10,
       "team_name": "Amager Volley.2",
-      "games_played": 6,
+      "games_played": 7,
       "games_won": 0,
-      "games_lost": 6,
-      "sets_won": 3,
-      "sets_lost": 18,
-      "balls_won": 424,
-      "balls_lost": 522,
+      "games_lost": 7,
+      "sets_won": 4,
+      "sets_lost": 21,
+      "balls_won": 511,
+      "balls_lost": 614,
       "points": 0
     }
   ],
@@ -1208,18 +1208,18 @@
       "address": "Englandsvej 61 2300 København S Danmark",
       "referee1": "Julie Molin de Blanck",
       "referee2": "Michael Staal",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
+      "result_home_sets": 3,
+      "result_away_sets": 1,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 25,
+      "away_balls1": 22,
+      "home_balls2": 23,
+      "away_balls2": 25,
+      "home_balls3": 25,
+      "away_balls3": 20,
+      "home_balls4": 25,
+      "away_balls4": 11,
       "home_balls5": null,
       "away_balls5": null,
       "result_note": "",
@@ -1237,18 +1237,18 @@
       "address": "Englandsvej 61 2300 København S Danmark",
       "referee1": "Daniel Turuianu",
       "referee2": "Vakant dommer",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
+      "result_home_sets": 1,
+      "result_away_sets": 3,
+      "home_points": 0,
+      "away_points": 3,
+      "home_balls1": 24,
+      "away_balls1": 26,
+      "home_balls2": 25,
+      "away_balls2": 15,
+      "home_balls3": 24,
+      "away_balls3": 26,
+      "home_balls4": 14,
+      "away_balls4": 25,
       "home_balls5": null,
       "away_balls5": null,
       "result_note": "",
@@ -2906,17 +2906,17 @@
     },
     {
       "date": "2026-10-10T13:00:00",
-      "team": "KV 61",
-      "points": 3,
-      "cumulative_points": 4,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-10T13:00:00",
       "team": "Lynge Uggeløse",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 1
+    },
+    {
+      "date": "2026-10-10T13:00:00",
+      "team": "KV 61",
+      "points": 3,
+      "cumulative_points": 4,
+      "game_number": 3
     },
     {
       "date": "2026-10-10T14:30:00",
@@ -2934,16 +2934,16 @@
     },
     {
       "date": "2026-10-11T14:30:00",
-      "team": "KSV.2",
-      "points": 3,
-      "cumulative_points": 3,
+      "team": "Gentofte Volley.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 2
     },
     {
       "date": "2026-10-11T14:30:00",
-      "team": "Gentofte Volley.2",
-      "points": 0,
-      "cumulative_points": 0,
+      "team": "KSV.2",
+      "points": 3,
+      "cumulative_points": 3,
       "game_number": 2
     },
     {
@@ -2962,16 +2962,23 @@
     },
     {
       "date": "2026-10-17T16:00:00",
+      "team": "KSV",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 2
+    },
+    {
+      "date": "2026-10-17T16:00:00",
       "team": "Amager Volley",
       "points": 0,
       "cumulative_points": 6,
       "game_number": 3
     },
     {
-      "date": "2026-10-17T16:00:00",
-      "team": "KSV",
-      "points": 3,
-      "cumulative_points": 6,
+      "date": "2026-10-20T20:00:00",
+      "team": "Amager Volley.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 2
     },
     {
@@ -2982,11 +2989,25 @@
       "game_number": 2
     },
     {
-      "date": "2026-10-20T20:00:00",
-      "team": "Amager Volley.2",
+      "date": "2026-10-25T10:00:00",
+      "team": "Amager Volley",
       "points": 0,
-      "cumulative_points": 0,
-      "game_number": 2
+      "cumulative_points": 6,
+      "game_number": 4
+    },
+    {
+      "date": "2026-10-25T10:00:00",
+      "team": "Gentofte Volley.2",
+      "points": 3,
+      "cumulative_points": 3,
+      "game_number": 3
+    },
+    {
+      "date": "2026-10-25T10:00:00",
+      "team": "KSV.2",
+      "points": 3,
+      "cumulative_points": 6,
+      "game_number": 3
     },
     {
       "date": "2026-10-25T10:00:00",
@@ -2996,24 +3017,17 @@
       "game_number": 3
     },
     {
-      "date": "2026-10-25T10:00:00",
-      "team": "Gentofte Volley.2",
-      "points": 3,
-      "cumulative_points": 3,
+      "date": "2026-10-25T12:00:00",
+      "team": "Amager Volley.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 3
     },
     {
-      "date": "2026-10-25T10:00:00",
-      "team": "Amager Volley",
-      "points": 0,
-      "cumulative_points": 6,
-      "game_number": 4
-    },
-    {
-      "date": "2026-10-25T10:00:00",
-      "team": "KSV.2",
+      "date": "2026-10-25T12:00:00",
+      "team": "KSV",
       "points": 3,
-      "cumulative_points": 6,
+      "cumulative_points": 9,
       "game_number": 3
     },
     {
@@ -3031,27 +3045,6 @@
       "game_number": 2
     },
     {
-      "date": "2026-10-25T12:00:00",
-      "team": "Amager Volley.2",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-25T12:00:00",
-      "team": "KSV",
-      "points": 3,
-      "cumulative_points": 9,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-31T16:00:00",
-      "team": "Amager Volley.2",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 4
-    },
-    {
       "date": "2026-10-31T16:00:00",
       "team": "VLI",
       "points": 3,
@@ -3059,10 +3052,10 @@
       "game_number": 4
     },
     {
-      "date": "2026-11-01T10:00:00",
-      "team": "KV 61",
+      "date": "2026-10-31T16:00:00",
+      "team": "Amager Volley.2",
       "points": 0,
-      "cumulative_points": 4,
+      "cumulative_points": 0,
       "game_number": 4
     },
     {
@@ -3070,6 +3063,13 @@
       "team": "KSV",
       "points": 3,
       "cumulative_points": 12,
+      "game_number": 4
+    },
+    {
+      "date": "2026-11-01T10:00:00",
+      "team": "KV 61",
+      "points": 0,
+      "cumulative_points": 4,
       "game_number": 4
     },
     {
@@ -3102,16 +3102,16 @@
     },
     {
       "date": "2026-11-07T14:00:00",
-      "team": "KV 61",
-      "points": 0,
-      "cumulative_points": 4,
+      "team": "KSV.2",
+      "points": 3,
+      "cumulative_points": 12,
       "game_number": 5
     },
     {
       "date": "2026-11-07T14:00:00",
-      "team": "KSV.2",
-      "points": 3,
-      "cumulative_points": 12,
+      "team": "KV 61",
+      "points": 0,
+      "cumulative_points": 4,
       "game_number": 5
     },
     {
@@ -3228,17 +3228,17 @@
     },
     {
       "date": "2026-11-28T14:00:00",
-      "team": "KSV",
-      "points": 3,
-      "cumulative_points": 21,
-      "game_number": 7
-    },
-    {
-      "date": "2026-11-28T14:00:00",
       "team": "Farum VK 2",
       "points": 0,
       "cumulative_points": 3,
       "game_number": 6
+    },
+    {
+      "date": "2026-11-28T14:00:00",
+      "team": "KSV",
+      "points": 3,
+      "cumulative_points": 21,
+      "game_number": 7
     },
     {
       "date": "2026-11-29T12:00:00",
@@ -3291,13 +3291,6 @@
     },
     {
       "date": "2026-12-06T13:00:00",
-      "team": "KV 61",
-      "points": 0,
-      "cumulative_points": 7,
-      "game_number": 7
-    },
-    {
-      "date": "2026-12-06T13:00:00",
       "team": "Lynge Uggeløse",
       "points": 1,
       "cumulative_points": 7,
@@ -3308,6 +3301,13 @@
       "team": "Farum VK 2",
       "points": 3,
       "cumulative_points": 6,
+      "game_number": 7
+    },
+    {
+      "date": "2026-12-06T13:00:00",
+      "team": "KV 61",
+      "points": 0,
+      "cumulative_points": 7,
       "game_number": 7
     },
     {
@@ -3326,16 +3326,44 @@
     },
     {
       "date": "2026-12-12T18:00:00",
+      "team": "KSV",
+      "points": 3,
+      "cumulative_points": 24,
+      "game_number": 8
+    },
+    {
+      "date": "2026-12-12T18:00:00",
       "team": "VLI",
       "points": 0,
       "cumulative_points": 15,
       "game_number": 8
     },
     {
-      "date": "2026-12-12T18:00:00",
-      "team": "KSV",
+      "date": "2026-12-13T10:00:00",
+      "team": "KV 61",
+      "points": 0,
+      "cumulative_points": 7,
+      "game_number": 8
+    },
+    {
+      "date": "2026-12-13T10:00:00",
+      "team": "Amager Volley",
       "points": 3,
-      "cumulative_points": 24,
+      "cumulative_points": 18,
+      "game_number": 8
+    },
+    {
+      "date": "2026-12-13T14:00:00",
+      "team": "Amager Volley.2",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 7
+    },
+    {
+      "date": "2026-12-13T14:00:00",
+      "team": "Farum VK 2",
+      "points": 3,
+      "cumulative_points": 9,
       "game_number": 8
     }
   ],
@@ -3347,7 +3375,7 @@
       "Gentofte Volley.2": "",
       "KSV": "",
       "KSV.2": "0-3",
-      "KV 61": "",
+      "KV 61": "3-1",
       "Lyngby-Gladsaxe Volley": "3-1",
       "Lynge Uggeløse": "",
       "VLI": ""
@@ -3355,7 +3383,7 @@
     "Amager Volley.2": {
       "Amager Volley": "",
       "Amager Volley.2": "",
-      "Farum VK 2": "",
+      "Farum VK 2": "1-3",
       "Gentofte Volley.2": "0-3",
       "KSV": "0-3",
       "KSV.2": "",

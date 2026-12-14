@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-13T09:48:20+00:00",
+    "exported_at": "2026-12-14T01:06:06+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -48,6 +48,19 @@
     {
       "pool_id": "4125",
       "rank": 3,
+      "team_name": "Enghave VK",
+      "games_played": 8,
+      "games_won": 5,
+      "games_lost": 3,
+      "sets_won": 19,
+      "sets_lost": 12,
+      "balls_won": 676,
+      "balls_lost": 610,
+      "points": 17
+    },
+    {
+      "pool_id": "4125",
+      "rank": 4,
       "team_name": "KSV.3",
       "games_played": 8,
       "games_won": 5,
@@ -57,19 +70,6 @@
       "balls_won": 657,
       "balls_lost": 597,
       "points": 16
-    },
-    {
-      "pool_id": "4125",
-      "rank": 4,
-      "team_name": "Enghave VK",
-      "games_played": 7,
-      "games_won": 4,
-      "games_lost": 3,
-      "sets_won": 16,
-      "sets_lost": 12,
-      "balls_won": 601,
-      "balls_lost": 556,
-      "points": 14
     },
     {
       "pool_id": "4125",
@@ -114,13 +114,13 @@
       "pool_id": "4125",
       "rank": 8,
       "team_name": "Lyngby-Gladsaxe WC",
-      "games_played": 7,
+      "games_played": 8,
       "games_won": 1,
-      "games_lost": 6,
+      "games_lost": 7,
       "sets_won": 5,
-      "sets_lost": 19,
-      "balls_won": 425,
-      "balls_lost": 574,
+      "sets_lost": 22,
+      "balls_won": 479,
+      "balls_lost": 649,
       "points": 3
     },
     {
@@ -1108,16 +1108,16 @@
       "address": "Enghavevej 90 2450 København SV Danmark",
       "referee1": "Mads Hendrichsen",
       "referee2": "Rosa Ines Mata Heredia",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
+      "result_home_sets": 3,
+      "result_away_sets": 0,
+      "home_points": 3,
+      "away_points": 0,
+      "home_balls1": 25,
+      "away_balls1": 17,
+      "home_balls2": 25,
+      "away_balls2": 19,
+      "home_balls3": 25,
+      "away_balls3": 18,
       "home_balls4": null,
       "away_balls4": null,
       "home_balls5": null,
@@ -2308,23 +2308,16 @@
     },
     {
       "date": "2026-09-20T11:30:00",
-      "team": "KSV.3",
-      "points": 3,
-      "cumulative_points": 3,
-      "game_number": 1
-    },
-    {
-      "date": "2026-09-20T11:30:00",
       "team": "VLI.2",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 1
     },
     {
-      "date": "2026-09-27T14:00:00",
-      "team": "Lyngby-Gladsaxe WC",
-      "points": 0,
-      "cumulative_points": 0,
+      "date": "2026-09-20T11:30:00",
+      "team": "KSV.3",
+      "points": 3,
+      "cumulative_points": 3,
       "game_number": 1
     },
     {
@@ -2335,15 +2328,8 @@
       "game_number": 2
     },
     {
-      "date": "2026-10-01T20:00:00",
-      "team": "Rosenlund Volley",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 1
-    },
-    {
-      "date": "2026-10-01T20:00:00",
-      "team": "Brøndby VK Wildcard",
+      "date": "2026-09-27T14:00:00",
+      "team": "Lyngby-Gladsaxe WC",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 1
@@ -2360,6 +2346,27 @@
       "team": "DTU Volley",
       "points": 3,
       "cumulative_points": 3,
+      "game_number": 1
+    },
+    {
+      "date": "2026-10-01T20:00:00",
+      "team": "Rosenlund Volley",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 1
+    },
+    {
+      "date": "2026-10-01T20:00:00",
+      "team": "Brøndby VK Wildcard",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 1
+    },
+    {
+      "date": "2026-10-04T10:00:00",
+      "team": "Lyngby-Gladsaxe Volley.2",
+      "points": 0,
+      "cumulative_points": 0,
       "game_number": 1
     },
     {
@@ -2370,13 +2377,6 @@
       "game_number": 2
     },
     {
-      "date": "2026-10-04T10:00:00",
-      "team": "Lyngby-Gladsaxe Volley.2",
-      "points": 0,
-      "cumulative_points": 0,
-      "game_number": 1
-    },
-    {
       "date": "2026-10-04T13:00:00",
       "team": "DTU Volley",
       "points": 3,
@@ -2420,24 +2420,17 @@
     },
     {
       "date": "2026-10-11T18:00:00",
-      "team": "Enghave VK",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 3
-    },
-    {
-      "date": "2026-10-11T18:00:00",
       "team": "Brøndby VK Wildcard",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 2
     },
     {
-      "date": "2026-10-24T13:00:00",
-      "team": "KSV.3",
-      "points": 0,
+      "date": "2026-10-11T18:00:00",
+      "team": "Enghave VK",
+      "points": 3,
       "cumulative_points": 6,
-      "game_number": 4
+      "game_number": 3
     },
     {
       "date": "2026-10-24T13:00:00",
@@ -2447,11 +2440,11 @@
       "game_number": 3
     },
     {
-      "date": "2026-10-24T16:30:00",
-      "team": "Lyngby-Gladsaxe Volley.2",
+      "date": "2026-10-24T13:00:00",
+      "team": "KSV.3",
       "points": 0,
-      "cumulative_points": 0,
-      "game_number": 3
+      "cumulative_points": 6,
+      "game_number": 4
     },
     {
       "date": "2026-10-24T16:30:00",
@@ -2461,8 +2454,8 @@
       "game_number": 4
     },
     {
-      "date": "2026-10-30T20:00:00",
-      "team": "Brøndby VK Wildcard",
+      "date": "2026-10-24T16:30:00",
+      "team": "Lyngby-Gladsaxe Volley.2",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 3
@@ -2475,18 +2468,11 @@
       "game_number": 2
     },
     {
-      "date": "2026-11-01T10:00:00",
-      "team": "Enghave VK",
-      "points": 1,
-      "cumulative_points": 7,
-      "game_number": 4
-    },
-    {
-      "date": "2026-11-01T10:00:00",
-      "team": "Rosenlund Volley",
-      "points": 3,
-      "cumulative_points": 9,
-      "game_number": 4
+      "date": "2026-10-30T20:00:00",
+      "team": "Brøndby VK Wildcard",
+      "points": 0,
+      "cumulative_points": 0,
+      "game_number": 3
     },
     {
       "date": "2026-11-01T10:00:00",
@@ -2497,9 +2483,30 @@
     },
     {
       "date": "2026-11-01T10:00:00",
+      "team": "Rosenlund Volley",
+      "points": 3,
+      "cumulative_points": 9,
+      "game_number": 4
+    },
+    {
+      "date": "2026-11-01T10:00:00",
       "team": "Lyngby-Gladsaxe WC",
       "points": 0,
       "cumulative_points": 3,
+      "game_number": 3
+    },
+    {
+      "date": "2026-11-01T10:00:00",
+      "team": "Enghave VK",
+      "points": 1,
+      "cumulative_points": 7,
+      "game_number": 4
+    },
+    {
+      "date": "2026-11-01T16:30:00",
+      "team": "Frederiksberg Volley",
+      "points": 3,
+      "cumulative_points": 6,
       "game_number": 3
     },
     {
@@ -2508,13 +2515,6 @@
       "points": 1,
       "cumulative_points": 7,
       "game_number": 5
-    },
-    {
-      "date": "2026-11-01T16:30:00",
-      "team": "Frederiksberg Volley",
-      "points": 3,
-      "cumulative_points": 6,
-      "game_number": 3
     },
     {
       "date": "2026-11-03T19:30:00",
@@ -2560,23 +2560,16 @@
     },
     {
       "date": "2026-11-08T14:00:00",
-      "team": "Lyngby-Gladsaxe Volley.2",
-      "points": 0,
-      "cumulative_points": 3,
-      "game_number": 5
-    },
-    {
-      "date": "2026-11-08T14:00:00",
       "team": "Enghave VK",
       "points": 3,
       "cumulative_points": 10,
       "game_number": 5
     },
     {
-      "date": "2026-11-14T16:30:00",
-      "team": "Frederiksberg Volley",
+      "date": "2026-11-08T14:00:00",
+      "team": "Lyngby-Gladsaxe Volley.2",
       "points": 0,
-      "cumulative_points": 7,
+      "cumulative_points": 3,
       "game_number": 5
     },
     {
@@ -2585,6 +2578,13 @@
       "points": 3,
       "cumulative_points": 21,
       "game_number": 7
+    },
+    {
+      "date": "2026-11-14T16:30:00",
+      "team": "Frederiksberg Volley",
+      "points": 0,
+      "cumulative_points": 7,
+      "game_number": 5
     },
     {
       "date": "2026-11-15T12:00:00",
@@ -2616,17 +2616,17 @@
     },
     {
       "date": "2026-11-22T12:00:00",
-      "team": "KSV.3",
-      "points": 3,
-      "cumulative_points": 13,
-      "game_number": 7
-    },
-    {
-      "date": "2026-11-22T12:00:00",
       "team": "Brøndby VK Wildcard",
       "points": 0,
       "cumulative_points": 0,
       "game_number": 5
+    },
+    {
+      "date": "2026-11-22T12:00:00",
+      "team": "KSV.3",
+      "points": 3,
+      "cumulative_points": 13,
+      "game_number": 7
     },
     {
       "date": "2026-11-22T19:30:00",
@@ -2686,24 +2686,17 @@
     },
     {
       "date": "2026-12-05T16:30:00",
-      "team": "VLI.2",
-      "points": 0,
-      "cumulative_points": 10,
-      "game_number": 6
-    },
-    {
-      "date": "2026-12-05T16:30:00",
       "team": "DTU Volley",
       "points": 3,
       "cumulative_points": 24,
       "game_number": 8
     },
     {
-      "date": "2026-12-06T12:00:00",
-      "team": "Lyngby-Gladsaxe WC",
+      "date": "2026-12-05T16:30:00",
+      "team": "VLI.2",
       "points": 0,
-      "cumulative_points": 3,
-      "game_number": 7
+      "cumulative_points": 10,
+      "game_number": 6
     },
     {
       "date": "2026-12-06T12:00:00",
@@ -2711,6 +2704,13 @@
       "points": 3,
       "cumulative_points": 15,
       "game_number": 6
+    },
+    {
+      "date": "2026-12-06T12:00:00",
+      "team": "Lyngby-Gladsaxe WC",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 7
     },
     {
       "date": "2026-12-06T16:00:00",
@@ -2742,17 +2742,31 @@
     },
     {
       "date": "2026-12-12T16:00:00",
+      "team": "Rosenlund Volley",
+      "points": 3,
+      "cumulative_points": 18,
+      "game_number": 7
+    },
+    {
+      "date": "2026-12-12T16:00:00",
       "team": "Frederiksberg Volley",
       "points": 3,
       "cumulative_points": 13,
       "game_number": 8
     },
     {
-      "date": "2026-12-12T16:00:00",
-      "team": "Rosenlund Volley",
+      "date": "2026-12-13T10:00:00",
+      "team": "Enghave VK",
       "points": 3,
-      "cumulative_points": 18,
-      "game_number": 7
+      "cumulative_points": 17,
+      "game_number": 8
+    },
+    {
+      "date": "2026-12-13T10:00:00",
+      "team": "Lyngby-Gladsaxe WC",
+      "points": 0,
+      "cumulative_points": 3,
+      "game_number": 8
     }
   ],
   "result_matrix": {
@@ -2785,7 +2799,7 @@
       "Frederiksberg Volley": "3-0",
       "KSV.3": "",
       "Lyngby-Gladsaxe Volley.2": "",
-      "Lyngby-Gladsaxe WC": "",
+      "Lyngby-Gladsaxe WC": "3-0",
       "Rosenlund Volley": "2-3",
       "VLI.2": ""
     },
