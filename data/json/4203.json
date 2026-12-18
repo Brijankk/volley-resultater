@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exported_at": "2026-12-17T02:24:31+00:00",
+    "exported_at": "2026-12-18T20:36:27+00:00",
     "scraper_version": "2.1.0",
     "validation": true
   },
@@ -48,6 +48,19 @@
     {
       "pool_id": "4203",
       "rank": 3,
+      "team_name": "Aalborg Volleyball.2 (T)",
+      "games_played": 1,
+      "games_won": 1,
+      "games_lost": 0,
+      "sets_won": 3,
+      "sets_lost": 2,
+      "balls_won": 111,
+      "balls_lost": 94,
+      "points": 3
+    },
+    {
+      "pool_id": "4203",
+      "rank": 4,
       "team_name": "Skive FVK (T)",
       "games_played": 1,
       "games_won": 1,
@@ -60,20 +73,20 @@
     },
     {
       "pool_id": "4203",
-      "rank": 4,
+      "rank": 5,
       "team_name": "Talenthold Danmark",
-      "games_played": 3,
+      "games_played": 4,
       "games_won": 0,
-      "games_lost": 3,
-      "sets_won": 2,
-      "sets_lost": 9,
-      "balls_won": 223,
-      "balls_lost": 261,
-      "points": 1
+      "games_lost": 4,
+      "sets_won": 4,
+      "sets_lost": 12,
+      "balls_won": 317,
+      "balls_lost": 372,
+      "points": 2
     },
     {
       "pool_id": "4203",
-      "rank": 5,
+      "rank": 6,
       "team_name": "IF Lyseng 2 (T)",
       "games_played": 0,
       "games_won": 0,
@@ -86,21 +99,8 @@
     },
     {
       "pool_id": "4203",
-      "rank": 6,
-      "team_name": "VK Vendsyssel (T)",
-      "games_played": 0,
-      "games_won": 0,
-      "games_lost": 0,
-      "sets_won": 0,
-      "sets_lost": 0,
-      "balls_won": 0,
-      "balls_lost": 0,
-      "points": 0
-    },
-    {
-      "pool_id": "4203",
       "rank": 7,
-      "team_name": "Aalborg Volleyball.2 (T)",
+      "team_name": "VK Vendsyssel (T)",
       "games_played": 0,
       "games_won": 0,
       "games_lost": 0,
@@ -264,20 +264,20 @@
       "address": "Hyldgårds Alle 9 7430 Ikast Danmark",
       "referee1": "Gunner Bendtsen",
       "referee2": "Carsten B. Nielsen",
-      "result_home_sets": null,
-      "result_away_sets": null,
-      "home_points": null,
-      "away_points": null,
-      "home_balls1": null,
-      "away_balls1": null,
-      "home_balls2": null,
-      "away_balls2": null,
-      "home_balls3": null,
-      "away_balls3": null,
-      "home_balls4": null,
-      "away_balls4": null,
-      "home_balls5": null,
-      "away_balls5": null,
+      "result_home_sets": 2,
+      "result_away_sets": 3,
+      "home_points": 1,
+      "away_points": 3,
+      "home_balls1": 18,
+      "away_balls1": 25,
+      "home_balls2": 25,
+      "away_balls2": 23,
+      "home_balls3": 25,
+      "away_balls3": 23,
+      "home_balls4": 18,
+      "away_balls4": 25,
+      "home_balls5": 8,
+      "away_balls5": 15,
       "result_note": "",
       "starts_at_time_known": true
     },
@@ -575,6 +575,20 @@
       "points": 3,
       "cumulative_points": 3,
       "game_number": 1
+    },
+    {
+      "date": "2026-12-18T18:30:00",
+      "team": "Talenthold Danmark",
+      "points": 1,
+      "cumulative_points": 2,
+      "game_number": 4
+    },
+    {
+      "date": "2026-12-18T18:30:00",
+      "team": "Aalborg Volleyball.2 (T)",
+      "points": 3,
+      "cumulative_points": 3,
+      "game_number": 1
     }
   ],
   "result_matrix": {
@@ -685,7 +699,7 @@
     "Talenthold Danmark": {
       "ASV Aarhus.3 (T)": "",
       "Aabyhøj IF (T)": "0-3",
-      "Aalborg Volleyball.2 (T)": "",
+      "Aalborg Volleyball.2 (T)": "2-3",
       "Aalborg Volleyball.3 (T)": "",
       "IF Lyseng 2 (T)": "",
       "SKF KFUM (T)": "0-3",
